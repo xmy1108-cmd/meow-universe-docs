@@ -9,6 +9,14 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-11-29
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 人物資料 | 中、英、日文關於頁的人物結構化資料補列 note、NewsPicks 與 Wantedly 三個公開來源，方便搜尋服務把各平台上的公開資料連回同一位創辦人。 | [中文關於頁](https://xmy.tw/about) · [英文關於頁](https://xmy.tw/en/about) · [日文關於頁](https://xmy.tw/ja/about) |
+| 喵宇宙共同平台 | 看板搜尋 | 本次核對喵互助看板已提供標題關鍵字搜尋。讀者可在童物傳承、輔具互助及丟前先問等看板輸入品名，搭配縣市或分類找贈送與徵求貼文。首次啟用時間待確認。 | [童物傳承](https://account.xmy.tw/contribute/help/s/kidsmeow) · [輔具互助](https://account.xmy.tw/contribute/help/s/caremeow) · [丟前先問](https://account.xmy.tw/contribute/help/s/garbagemeow) |
+| 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 450 筆。讀者可從資料透明頁核對收錄來源與更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+
 ## 2026-11-28
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -25,6 +33,7 @@
 | 停車喵 | 工具網址與搜尋 | 網站地圖移出 61 個工具網址，逐一核對均回傳找不到頁面，範圍包含工具總覽、費用試算與停車比較。耶誕與跨年商圈的停車交管工具仍可查閱。 | [網站地圖](https://parkingmeow.com.tw/sitemap.xml) · [耶誕與跨年停車交管](https://parkingmeow.com.tw/tools/2026-holiday-event-parking/) |
 | 考試喵 | 內容發布 | 新增 3 篇托福與數位 SAT 指南。考生可查托福新分數量尺和寄送方式、托福家考設備及環境規定，以及 SAT 的題型、練習資源與考期。 | [托福新制](https://exammeow.com.tw/articles/toefl-ibt-2026-new-score-scale-registration-score-sending/) · [托福家考](https://exammeow.com.tw/articles/toefl-ibt-home-edition-equipment-room-rules/) · [數位 SAT](https://exammeow.com.tw/articles/digital-sat-format-official-practice-test-dates-2026-2027/) |
 | 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 444 筆。讀者可從資料透明頁核對來源與更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| XMY（xmy.tw） | 站名更新 | 中文版站名改採創辦人的中英文署名，同步更新導覽、頁尾及社群分享使用的站名。讀者可用一致的名稱辨認母站。 | [XMY 首頁](https://xmy.tw/) · [中文關於頁](https://xmy.tw/about) |
 
 ## 2026-11-27
 
