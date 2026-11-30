@@ -9,6 +9,19 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-11-30
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 國際媒體頁新增 3 則當日刊出的專家問答，並補登 7 則既有的 Connectively 專家問答。讀者可從清單前往原文，查閱跨語言用詞、電商獲客、軟體團隊招聘等做法。英文及日文媒體頁也增列多則問答。 | [國際媒體](https://xmy.tw/international-media) · [英文媒體頁](https://xmy.tw/en/media) · [日文媒體頁](https://xmy.tw/ja/media) |
+| XMY（xmy.tw） | 研究發布 | 公開台灣衛生紙與濕式清潔產業分析。讀者可比較四層抽取式衛生紙、可沖式濕衛與功能濕巾，並從原料、製造及通路三個環節了解價格與成本。 | [台灣衛生紙與濕式清潔產業分析](https://xmy.tw/articles/taiwan-tissue-wipes-industry-analysis) |
+| 幼兒喵 | 園所資料與導覽 | 為台北市中正區與大安區 2 間名稱相近的幼兒園加上相互連結，並標出另一園所的行政區，方便家長核對完整園名與地址。 | [中正區園所](https://kidsmeow.com.tw/place/k5cc1c0330b/) · [大安區園所](https://kidsmeow.com.tw/place/kabcc036d0c/) |
+| 診所喵 | 院所資料與導覽 | 更新 3 個院所頁。1 頁補上院方門診時間與線上掛號連結，另 2 頁互相連結以區分石園診所與石園中醫診所。讀者可直接前往院方確認，並選對院所。 | [院方掛號入口範例](https://clinicmeow.com.tw/place/3531033596/) · [石園診所](https://clinicmeow.com.tw/place/3532091805/) · [石園中醫診所](https://clinicmeow.com.tw/place/3832091267/) |
+| Care喵 | 內容修訂 | 更新 4 篇長照指南，涵蓋輔具補助、部分負擔、服務項目與費用，以及長照人員積分查詢。讀者可查看申請、費用試算或認證更新的步驟，並核對文章上的更新日期。 | [輔具補助指南](https://caremeow.com.tw/articles/ltc-assistive-device-quota-2026/) · [部分負擔試算](https://caremeow.com.tw/articles/ltc-copayment-rate-calculation/) · [服務費用表](https://caremeow.com.tw/articles/ltc-service-items-fee-table/) · [積分查詢指南](https://caremeow.com.tw/articles/ltc-credits-query-guide/) |
+| Care喵 | 工具網址與網站地圖 | 工具網站地圖移出 6 個網址，逐一複查均無法開啟，涵蓋出院準備、機構參觀、居家防跌、喘息、交通接送與長照扣除額。總網站地圖也移出原標籤子地圖，工具與標籤總覽仍可查閱。 | [工具總覽](https://caremeow.com.tw/tools/) · [工具網站地圖](https://caremeow.com.tw/sitemap-tools.xml) · [標籤總覽](https://caremeow.com.tw/tags/) |
+| 喵宇宙共 7 站 | 專欄導覽 | 步道喵、鍋具喵、除濕機喵、航空喵、考試喵、文案喵及電費喵從首頁選單移除目前沒有文章的專欄入口。各站專欄頁仍可直接開啟。 | [航空喵首頁](https://aviationmeow.com.tw/) · [航空喵專欄](https://aviationmeow.com.tw/columns/) · [考試喵首頁](https://exammeow.com.tw/) · [考試喵專欄](https://exammeow.com.tw/columns/) |
+| 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 456 筆。讀者可從資料透明頁核對收錄來源與更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+
 ## 2026-11-29
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -16,6 +29,7 @@
 | XMY（xmy.tw） | 人物資料 | 中、英、日文關於頁的人物結構化資料補列 note、NewsPicks 與 Wantedly 三個公開來源，方便搜尋服務把各平台上的公開資料連回同一位創辦人。 | [中文關於頁](https://xmy.tw/about) · [英文關於頁](https://xmy.tw/en/about) · [日文關於頁](https://xmy.tw/ja/about) |
 | 喵宇宙共同平台 | 看板搜尋 | 本次核對喵互助看板已提供標題關鍵字搜尋。讀者可在童物傳承、輔具互助及丟前先問等看板輸入品名，搭配縣市或分類找贈送與徵求貼文。首次啟用時間待確認。 | [童物傳承](https://account.xmy.tw/contribute/help/s/kidsmeow) · [輔具互助](https://account.xmy.tw/contribute/help/s/caremeow) · [丟前先問](https://account.xmy.tw/contribute/help/s/garbagemeow) |
 | 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 450 筆。讀者可從資料透明頁核對收錄來源與更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| KOLpedia | 平台與路由 | 更新公開內容的伺服器供應方式，品牌合作履歷與排行榜沿用原網址。讀者仍可從人物索引找創作者，並查看品牌的公開合作紀錄。 | [人物索引](https://kolpedia.tw/creators) · [排行榜](https://kolpedia.tw/rankings) · [品牌合作履歷範例](https://kolpedia.tw/brand/kol) |
 
 ## 2026-11-28
 
