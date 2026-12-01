@@ -9,6 +9,30 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-01
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 研究、工具與主題導覽 | 上線都更與危老專區。本批核對到 15 篇文章、14 個工具與資源頁，以及 6 個主題頁。讀者可比對更新地區、整理送件文件，並試算容積、地主分回及重建期間現金流。 | [都更危老工具區](https://xmy.tw/tools/renewal) · [地號查更新地區](https://xmy.tw/articles/check-urban-renewal-area-by-land-parcel) · [重建現金流試算](https://xmy.tw/tools/renewal/chongjian-xianjinliu) · [危老重建主題](https://xmy.tw/tag/dangerous-old-building) |
+| XMY（xmy.tw） | 網址與語言導覽 | 日文首頁改用 `/jp`，舊首頁 `/ja` 以 HTTP 301 轉址。網站地圖與母站首頁的日文切換連結已採用新網址，讀者用舊書籤仍可進入日文首頁。 | [日文首頁](https://xmy.tw/jp) · [舊首頁](https://xmy.tw/ja) · [網站地圖](https://xmy.tw/sitemap.xml) |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 中、英、日文媒體頁補登 5 則已公開的 Connectively 問答。讀者可查閱商業指標如何避免錯誤誘因、降低結帳流失、降低分析技術債、交付重大軟體改動及用 AI 紀錄財務研究判斷等做法。 | [國際媒體](https://xmy.tw/international-media) · [英文媒體頁](https://xmy.tw/en/media) · [日文媒體頁](https://xmy.tw/ja/media) · [商業指標問答](https://informaticsmagazine.com/qa/using-business-metrics-without-creating-bad-incentives/#answer13) · [結帳流失問答](https://trendsetting.io/qa/reducing-ecommerce-checkout-abandonment/#answer17) |
+| XMY（xmy.tw） | 頁尾導覽 | 首頁與專欄列表的共用頁尾移除「專家共創專欄」連結。讀者仍可從已核對的中文主選單或原網址進入專欄。 | [XMY 首頁](https://xmy.tw/) · [專家共創專欄](https://xmy.tw/columns) |
+| 里長喵 | 資料批次與排行 | 公開 391 個全台、縣市及行政區的村里排行頁。全台總覽可比較 7,781 里的人口，以及有所得資料的 7,705 里，另提供人口密度及高齡人口占比排行。 | [全台村里排行](https://villagemeow.com.tw/rankings/) · [村里工具網站地圖](https://villagemeow.com.tw/sitemap-village-tools.xml) |
+| 里長喵 | 在地查詢與生活工具 | 公開居住體檢卡、兩里比較、民生報修分流及垃圾車查詢指南。讀者可從門牌查到所屬村里後查看資料，並依報修情境找六都官方窗口。 | [居住體檢卡](https://villagemeow.com.tw/tools/address-checkup/) · [兩里比較](https://villagemeow.com.tw/tools/compare/) · [民生報修](https://villagemeow.com.tw/tools/report-router/) · [清運查詢](https://villagemeow.com.tw/tools/garbage-truck/) |
+| 里長喵 | 學區查詢 | 公開臺北市 115 學年度國中小學區總覽與 12 區查詢頁。家長可依行政區及里鄰查國小、國中及共同學區，再核對官方資料。 | [臺北市學區總覽](https://villagemeow.com.tw/schools/taipei/) · [松山區查詢範例](https://villagemeow.com.tw/schools/taipei/63000010/) |
+| 里長喵 × 喵互助 | 跨站工具與公開試點 | 三重區新增大型家具再利用指南。住戶可製作自取分享草稿、查新北市官方捐贈與清運管道，或進入喵互助看新北自取贈物並登入刊登。 | [三重家具再利用](https://villagemeow.com.tw/tools/furniture-reuse/sanchong/) · [鄰里互助看板](https://account.xmy.tw/contribute/help/s/villagemeow) |
+| 里長喵 | 選舉資料修正 | 桃園市中壢區三民里及大園區和平里的村里頁與行政區頁補上同票抽籤結果。讀者可查看原票數、抽籤結果與選委會公告。 | [三民里](https://villagemeow.com.tw/village/68000020048-village/) · [和平里](https://villagemeow.com.tw/village/68000060004-village/) · [桃園市選委會](https://web.cec.gov.tw/tyec/article/66448) |
+| 診所喵 | 內容發布 | 公開 31 篇就醫、篩檢與健保指南，涵蓋疫苗紀錄、慢箋領藥、兒童發展篩檢及各地衛生所活動。讀者可查準備文件、掛號方式及院所窗口。 | [文章網站地圖](https://clinicmeow.com.tw/sitemap-articles.xml) · [慢箋領藥](https://clinicmeow.com.tw/articles/chronic-prescription-pharmacy-closed-refill/) · [兒童發展篩檢](https://clinicmeow.com.tw/articles/xizhi-child-development-screening-booking/) |
+| 幼兒喵 | 研究與內容發布 | 公開 9 篇內容，包括平價幼兒園名額分布、育兒津貼、早療補助及特教幼兒安置。家長可比較各地供給、核對期限並查送件方式。早療標籤頁也已收錄本批相關指南。 | [文章網站地圖](https://kidsmeow.com.tw/sitemap-articles.xml) · [平價幼兒園名額分布](https://kidsmeow.com.tw/articles/affordable-kindergarten-capacity-distribution-2026/) · [育兒津貼申請](https://kidsmeow.com.tw/articles/childcare-allowance-2-5-dec-31-deadline-2026/) · [早療主題](https://kidsmeow.com.tw/tag/early-intervention/) |
+| 勞工喵 | 內容修訂 | 更新照顧家人時留職停薪與減少工時指南的修法進度。讀者可從同一頁核對現行適用範圍、草案進度及公開來源。 | [家庭照顧與工時指南](https://labormeow.com.tw/articles/family-caregiver-unpaid-leave-reduced-hours-who-is-covered/) |
+| 生日喵 | 內容修訂 | 更新一萬天生日指南，解釋出生第 10,000 天與出生後滿 10,000 天的差別，並提供星期與閏年的計算範例。 | [一萬天生日指南](https://birthdaymeow.com.tw/guides/10000th-day-age-and-weekday/) |
+| 月子喵 | 內容修訂 | 更新 2 篇產後護理之家評鑑指南。讀者可理解評鑑狀態、核對查詢方式，並在預約參觀前整理要確認的資料。 | [評鑑結果的差別](https://yuezimeow.com.tw/articles/accreditation-explained/) · [評鑑結果查詢指南](https://yuezimeow.com.tw/articles/how-to-choose-accreditation-tips/) |
+| 按摩喵 | 內容修訂 | 更新按摩及傳統整復推拿場所的登記指南，補充台北、新北的官方查詢與文件線索，方便讀者核對店家資料或準備開業。 | [按摩場所登記指南](https://massagemeow.com.tw/articles/massage-shop-registration/) |
+| 日本喵 | 內容修訂 | 更新日本旅客政策時間表，整理出境稅、免稅制度與沖繩住宿稅的適用日期及查詢入口，方便出發前核對。 | [日本旅客政策時間表](https://japanmeow.com.tw/articles/tourism-policy-impact/) |
+| 才藝喵 | 內容修訂 | 更新補習班立案查詢指南。家長可先查公開登記，再核對招生名稱及實際上課地址。 | [補習班立案查詢指南](https://talentmeow.com.tw/articles/moe-cram-school-registry/) |
+| 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 462 筆。讀者可從資料透明頁核對來源及最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 1 日。讀者可從首頁查看收錄狀態，再到事件列表核對個案範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-11-30
 
 | 站點 | 分類 | 更新 | 公開來源 |
