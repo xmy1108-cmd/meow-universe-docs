@@ -9,6 +9,19 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-02
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 研究發布 | 公開「建築獎項事典」，含 42 篇國內外獎項介紹及 1 篇系列總覽，另新增「建築獎項」主題頁。讀者可比較主辦單位、評選方式、歷屆得主與官方查詢入口。 | [建築獎項事典](https://xmy.tw/articles/architecture-awards-guide) · [建築獎項主題](https://xmy.tw/tag/architecture-awards) |
+| XMY（xmy.tw） | 財經內容發布 | 公開 6 篇財經文章，涵蓋標普 500、費城半導體指數、VIX、台股暫停交易、美光庫藏股授權與波克夏持股安排。讀者可查各項指標或制度的定義與查證方式。 | [網站地圖](https://xmy.tw/sitemap.xml) · [標普 500 指南](https://xmy.tw/articles/sp500-index-explained-2026) · [台股暫停交易指南](https://xmy.tw/articles/taiwan-stock-trading-halt-suspension-rules) · [美光庫藏股解析](https://xmy.tw/articles/micron-buyback-authorization-explained-2026) |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 中、英、日文媒體頁增列 4 則已刊出的專家問答。讀者可查閱外部資料驗證、電商回購、站內連結與高階主管社群發言的實務做法。 | [國際媒體](https://xmy.tw/international-media) · [英文媒體頁](https://xmy.tw/en/media) · [日文媒體頁](https://xmy.tw/ja/media) · [外部資料查證](https://informaticsmagazine.com/qa/how-data-teams-avoid-misleading-external-data/#answer14) · [電商回購](https://trendsetting.io/qa/how-to-turn-first-time-ecommerce-buyers-into-repeat-customers/#answer13) |
+| XMY（xmy.tw）× 日本喵 | 站群名錄 | 喵宇宙中英文營運目錄新增日本喵。讀者可從母站前往查找日本入境、交通、換匯與自由行準備指南，並瀏覽日本水果專區。 | [中文名錄](https://xmy.tw/meow-universe) · [英文名錄](https://xmy.tw/en/meow-universe) · [日本喵](https://japanmeow.com.tw/) · [日本水果專區](https://japanmeow.com.tw/fruits/) |
+| 垃圾車喵 | 清運資料批次 | 接入宜蘭縣 12 個鄉鎮市及澎湖縣馬公市的官方班表。13 個地區頁已公開，讀者可查清運站點、停靠時間與來源。 | [宜蘭市班表](https://garbagemeow.com.tw/areas/%E5%AE%9C%E8%98%AD%E7%B8%A3/%E5%AE%9C%E8%98%AD%E5%B8%82) · [馬公市班表](https://garbagemeow.com.tw/areas/%E6%BE%8E%E6%B9%96%E7%B8%A3/%E9%A6%AC%E5%85%AC%E5%B8%82) · [網站地圖](https://garbagemeow.com.tw/sitemap.xml) |
+| 診所喵 | 內容發布 | 公開 31 篇就醫與公共衛生指南，包含產檢、疫苗門診、就醫補助及假牙補助等。讀者可查看各地申請、預約或就診前要準備的事項。 | [文章網站地圖](https://clinicmeow.com.tw/sitemap-articles.xml) · [嘉義市產檢補助](https://clinicmeow.com.tw/articles/chiayi-city-prenatal-newborn-screening-subsidy-2026/) · [臺中假牙補助指南](https://clinicmeow.com.tw/articles/taichung-senior-denture-subsidy-dec11-claim-deadline-2026/) |
+| 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 468 筆。讀者可在資料透明頁確認來源收錄和最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁顯示最近一次公開資料同步日期為 12 月 2 日。讀者可從首頁查收錄狀態，再到事件列表辨認資料範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-01
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -32,6 +45,8 @@
 | 才藝喵 | 內容修訂 | 更新補習班立案查詢指南。家長可先查公開登記，再核對招生名稱及實際上課地址。 | [補習班立案查詢指南](https://talentmeow.com.tw/articles/moe-cram-school-registry/) |
 | 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 462 筆。讀者可從資料透明頁核對來源及最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 1 日。讀者可從首頁查看收錄狀態，再到事件列表核對個案範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+| 稅務喵 | 內容修訂 | 更新地價稅繳款書查詢指南，整理未收到繳款書時的查詢、補單及繳納入口，並標出本年度各管道的適用時間。 | [地價稅查詢與補單指南](https://taxmeow.com.tw/articles/land-value-tax-bill-lookup/) |
+| 英國喵 | 內容修訂 | 更新英國旅遊購物退稅指南，補列英格蘭、蘇格蘭、威爾斯與北愛爾蘭不同的適用範圍和官方查詢入口，方便出發前核對。 | [英國購物退稅指南](https://ukmeow.com.tw/articles/uk-shopping-tax-refund/) |
 
 ## 2026-11-30
 
