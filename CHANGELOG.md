@@ -9,6 +9,20 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-03
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 建築研究發布 | 公開 34 篇國內外建築師及事務所介紹、1 篇系列總覽與「建築師」主題頁。讀者可從代表作、工作經歷與事務所資料延伸閱讀。 | [建築師介紹總覽](https://xmy.tw/articles/architects-guide) · [建築師主題](https://xmy.tw/tag/architects) · [代表頁面](https://xmy.tw/articles/architect-tadao-ando) |
+| XMY（xmy.tw） | 商用不動產研究 | 公開 10 篇商用不動產研究，涵蓋台北辦公室供給、租金、空置率、辦公室搬遷，以及全台商用與工業不動產交易。讀者可按市場與物業類型查比較資料。 | [台灣商用不動產總覽](https://xmy.tw/articles/taiwan-commercial-real-estate-2026-map) · [台北辦公室新供給](https://xmy.tw/articles/taipei-office-new-supply-2026-2027) · [辦公室租金](https://xmy.tw/articles/taipei-office-rent-2026-q3) |
+| XMY（xmy.tw） | 生活行事曆與內容發布 | 新增 16 篇 12 月及 1 月的生活行事曆文章，涵蓋年末特休、節稅、寒流、春節車票與學測準備。另有 11 個日期頁補列網站地圖，讀者可按日期找準備事項與延伸閱讀。 | [生活行事曆](https://xmy.tw/insights/calendar) · [12 月 17 日頁](https://xmy.tw/insights/calendar/12-17) · [春節車票指南](https://xmy.tw/articles/lunar-new-year-2027-train-ticket-presale-dates-where-to-check) · [網站地圖](https://xmy.tw/sitemap.xml) |
+| XMY（xmy.tw） | 財經與產業內容 | 公開 3 篇文章，整理台積電 ADR 溢價算法、SpaceX 股票閉鎖期，以及輝達晶片走私調查的官方文件。讀者可查看計算口徑、公告與原始資料。 | [台積電 ADR 溢價](https://xmy.tw/articles/tsmc-adr-premium-explained-2026) · [SpaceX 閉鎖期](https://xmy.tw/articles/spacex-spcx-lockup-expiry-dec-8-2026) · [輝達晶片調查資料](https://xmy.tw/articles/nvidia-chip-smuggling-probe-official-facts-2026) |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 中、英、日文媒體頁補登 2 則已刊出的專家問答。讀者可從媒體頁前往原文，查閱如何把公司優先事項轉成團隊目標，以及零售商如何統一門市與線上的資訊。 | [國際媒體](https://xmy.tw/international-media) · [團隊目標問答](https://goalsetting.co/qa/how-to-turn-broad-business-priorities-into-actionable-team-goals/#answer18) · [零售通路問答](https://retailingcentral.com/qa/how-retailers-reduce-confusion-across-stores-and-online/#answer12) |
+| 診所喵 | 內容發布 | 公開 18 篇就醫與健康指南，涵蓋社區癌症篩檢、疫苗與就醫準備、長者健檢及住宿式照顧補助。讀者可按地區查看申請、預約及查詢入口。 | [文章網站地圖](https://clinicmeow.com.tw/sitemap-articles.xml) · [嘉義縣社區篩檢](https://clinicmeow.com.tw/articles/chiayi-county-community-cancer-screening-dec-2026/) · [住宿式照顧補助](https://clinicmeow.com.tw/articles/residential-care-subsidy-apply-by-dec16-2026-families/) |
+| 幼兒喵 | 內容發布與主題導覽 | 公開 6 篇親子內容，涵蓋臨時托育預約與補助、特教安置、親子館與共讀活動。新增「親職教育」主題入口，家長可按需求找指南。 | [文章網站地圖](https://kidsmeow.com.tw/sitemap-articles.xml) · [新竹臨托補助](https://kidsmeow.com.tw/articles/hsinchu-temporary-childcare-subsidy-december-31-2026/) · [親職教育主題](https://kidsmeow.com.tw/tag/parenting-education/) |
+| 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 474 筆。讀者可從資料透明頁確認來源及最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 3 日。讀者可查看資料時間，並沿事件列表核對個案範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-02
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -21,6 +35,8 @@
 | 診所喵 | 內容發布 | 公開 31 篇就醫與公共衛生指南，包含產檢、疫苗門診、就醫補助及假牙補助等。讀者可查看各地申請、預約或就診前要準備的事項。 | [文章網站地圖](https://clinicmeow.com.tw/sitemap-articles.xml) · [嘉義市產檢補助](https://clinicmeow.com.tw/articles/chiayi-city-prenatal-newborn-screening-subsidy-2026/) · [臺中假牙補助指南](https://clinicmeow.com.tw/articles/taichung-senior-denture-subsidy-dec11-claim-deadline-2026/) |
 | 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 468 筆。讀者可在資料透明頁確認來源收錄和最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
 | 食安喵 | 資料同步 | 首頁顯示最近一次公開資料同步日期為 12 月 2 日。讀者可從首頁查收錄狀態，再到事件列表辨認資料範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+| XMY（xmy.tw） | 頁面標題與摘要 | 更新 KV Cache、FDE、短劇 App、節日查詢及建商品牌等頁面的標題與描述，讓讀者在點開前更容易辨認頁面回答的問題。 | [KV Cache 解析](https://xmy.tw/articles/ai-memory-supercycle/kv-cache-ai-memory-hierarchy) · [FDE 解析](https://xmy.tw/articles/fde-ai-business-model/what-is-forward-deployed-engineer) · [短劇 App 比較](https://xmy.tw/articles/overseas-short-drama-ai-2026/short-drama-app-ranking-business-models) |
+| XMY（xmy.tw） | 研究內容補充 | 亞昕、國美、惠宇、元利 4 篇建商品牌觀察補上可直接閱讀的常見問題。讀者可先查看重點，再回到文章核對脈絡。 | [亞昕](https://xmy.tw/articles/taiwan-builder-brand-yashin) · [國美](https://xmy.tw/articles/taiwan-builder-brand-goodman) · [惠宇](https://xmy.tw/articles/taiwan-builder-brand-huyuu) · [元利](https://xmy.tw/articles/taiwan-builder-brand-yuanli) |
 
 ## 2026-12-01
 
