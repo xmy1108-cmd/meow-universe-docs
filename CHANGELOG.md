@@ -9,6 +9,28 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-04
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 查詢工具 | 公開台灣品牌建商工程進度查詢總覽與 30 家建商詳情。讀者可搜尋建商，核對官網、屋主專區與客服等查詢管道，並辨認 16 家已核實與 14 家待查的狀態。 | [工程進度查詢](https://xmy.tw/real-estate/construction-progress) · [冠德建設範例](https://xmy.tw/real-estate/construction-progress/kindom) |
+| XMY（xmy.tw） | 產業專題與試算 | 公開「全球衛生紙帝國」專區，網站地圖新增 62 個專區網址，包含品牌、製造商、零售通路及單抽成本試算。讀者可換算每包與每抽成本，另有新文章說明如何從紙漿行情追到台灣零售價格。 | [全球衛生紙帝國](https://xmy.tw/paper-tissue-empire/) · [單抽成本試算](https://xmy.tw/paper-tissue-empire/compare/) · [台灣衛生紙成本分析](https://xmy.tw/articles/wood-pulp-price-taiwan-tissue-cost) · [網站地圖](https://xmy.tw/sitemap.xml) |
+| XMY（xmy.tw） | 生活行事曆與內容發布 | 新增 12 篇生活行事曆文章，涵蓋跨年交通、冬至、山區出遊及志工活動等主題。網站地圖另增列 11 個日期頁，方便讀者按日找清單與延伸閱讀。 | [生活行事曆](https://xmy.tw/insights/calendar) · [跨年返家計畫](https://xmy.tw/articles/new-years-eve-2026-2027-get-home-plan) · [網站地圖](https://xmy.tw/sitemap.xml) |
+| XMY（xmy.tw） | 生活行事曆修訂 | 11 篇既有行事曆文章的網站地圖更新日改為 12 月 4 日。已核對扣繳憑單指南分開整理申報與填發期限，春節車票指南也可查兩家鐵路業者的預售入口。 | [扣繳憑單指南](https://xmy.tw/articles/withholding-statement-2027-deadline-checklist) · [春節車票指南](https://xmy.tw/articles/lunar-new-year-2027-train-ticket-presale-dates-where-to-check) · [網站地圖](https://xmy.tw/sitemap.xml) |
+| XMY（xmy.tw） | 文章網址與網站地圖 | 低溫特報燈號、學測前五天清單與春節車票開賣後備案的 3 個文章網址移出網站地圖，均回傳找不到頁面。讀者仍可從行事曆日期頁查閱目前提供的主題資訊。 | [網站地圖](https://xmy.tw/sitemap.xml) · [1 月 9 日](https://xmy.tw/insights/calendar/01-09) · [1 月 13 日](https://xmy.tw/insights/calendar/01-13) · [1 月 17 日](https://xmy.tw/insights/calendar/01-17) |
+| 家事喵 | 內容發布 | 公開 19 篇家用紙品與清潔指南。讀者可比較紙巾、濕式衛生紙及清潔用品的規格、包裝和使用情境。 | [網站地圖](https://houseworkmeow.com.tw/sitemap.xml) · [春風濕式衛生紙指南](https://houseworkmeow.com.tw/articles/andante-moist-toilet-paper-package-guide/) · [藍色工業擦拭紙辨識](https://houseworkmeow.com.tw/articles/costco-blue-shop-towels-identification/) |
+| 幼兒喵 | 內容發布 | 公開 5 篇嬰幼兒濕紙巾與加熱器指南，方便家長核對成分標示、包裝規格、單張成本及加熱器適用尺寸。 | [文章網站地圖](https://kidsmeow.com.tw/sitemap-articles.xml) · [濕紙巾成分標示](https://kidsmeow.com.tw/articles/baby-water-wipes-ingredient-labels/) · [濕紙巾加熱器](https://kidsmeow.com.tw/articles/combi-wipe-warmer-fit-guide/) |
+| 鍋具喵 | 內容發布 | 公開 4 篇廚房紙巾與濕巾指南，幫助讀者依吸油、去油清潔、紙巾尺寸或微波標示選擇用品。 | [微波使用標示](https://cookwaremeow.com.tw/guides/kitchen-paper-towel-microwave-labels/) · [廚房紙巾尺寸](https://cookwaremeow.com.tw/guides/kitchen-paper-towel-sheet-sizes/) |
+| ESG喵 | 內容發布 | 公開 3 篇再生衛生紙指南，讀者可比較環保標章、FSC 標示、款式及用途。 | [環保標章與 FSC](https://esgmeow.com.tw/learn/eco-friendly-toilet-paper-labels/) · [再生衛生紙比較](https://esgmeow.com.tw/learn/recycled-toilet-paper-tradeoffs/) |
+| 商務中心喵 | 內容發布 | 公開 3 篇辦公室紙品採購指南，讀者可查擦手紙盒選擇、擦手紙批量採購，以及廣告面紙校稿與比價。 | [辦公室擦手紙採購](https://businesscentermeow.com.tw/articles/office-paper-hand-towel-bulk-buying/) · [廣告面紙訂購](https://businesscentermeow.com.tw/articles/custom-pocket-tissue-procurement/) |
+| 在日本喵（jpmeow.com.tw） | 內容發布 | 公開 2 篇赴日紙品指南，讀者可辨認日本捲筒衛生紙包裝，並查濕紙巾的手提與託運資訊。 | [日本捲筒衛生紙](https://jpmeow.com.tw/guide/japan-toilet-roll-package-guide/) · [濕紙巾赴日攜帶指南](https://jpmeow.com.tw/guide/wet-wipes-carry-on-japan/) |
+| 台灣房地產喵 | 內容發布 | 公開 2 篇居家與交屋指南。讀者可查浴櫃衛生紙孔如何預留尺寸，以及透天厝交屋時如何確認化糞池位置。 | [浴櫃開孔指南](https://housemeow.com.tw/articles/bathroom-vanity-tissue-slot-dimensions/) · [透天厝交屋檢查](https://housemeow.com.tw/articles/townhouse-septic-tank-location/) |
+| 回收喵 | 內容發布 | 公開濕紙巾盒蓋再利用指南，讀者可查清理與黏貼做法，以及不適合再利用時的處理方式。 | [濕紙巾盒蓋再利用](https://recyclemeow.com.tw/articles/wet-wipe-lid-reuse/) |
+| 步道喵 | 內容發布 | 公開登山面紙選擇指南，整理隨身防潮、乾濕分裝及把垃圾帶下山的做法。 | [登山面紙指南](https://trailmeow.com.tw/articles/hiking-pocket-tissues/) |
+| 台股喵 | 產業內容發布 | 公開春風衛生紙與正隆的產業指南，讀者可從生活品牌查到製造商，並區分家用紙品與工業用紙事業。 | [春風與正隆產業指南](https://twstockmeow.com.tw/articles/andante-cheng-loong-consumer-paper/) |
+| 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 480 筆。讀者可從資料透明頁查來源紀錄及最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 4 日。讀者可查看資料時間，並由事件列表核對出處與影響範圍。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-03
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -22,6 +44,8 @@
 | 幼兒喵 | 內容發布與主題導覽 | 公開 6 篇親子內容，涵蓋臨時托育預約與補助、特教安置、親子館與共讀活動。新增「親職教育」主題入口，家長可按需求找指南。 | [文章網站地圖](https://kidsmeow.com.tw/sitemap-articles.xml) · [新竹臨托補助](https://kidsmeow.com.tw/articles/hsinchu-temporary-childcare-subsidy-december-31-2026/) · [親職教育主題](https://kidsmeow.com.tw/tag/parenting-education/) |
 | 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 474 筆。讀者可從資料透明頁確認來源及最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 3 日。讀者可查看資料時間，並沿事件列表核對個案範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+| XMY（xmy.tw） | 研究發布 | 補登 8 篇建商工程進度揭露研究，含 30 家品牌建商總覽與 7 篇延伸文章。讀者可比較官網、屋主 App 與客服的資訊差異，並查預售屋工程進度的公開管道。 | [30 家建商揭露盤點](https://xmy.tw/articles/taiwan-builder-construction-progress-audit) · [預售屋查詢指南](https://xmy.tw/articles/presale-construction-progress-inquiry) |
+| 頂讓喵 | 指南內容與搜尋 | 公開指南網站地圖列有 20 篇標示 12 月 3 日的文章，抽查商用冰箱與烤箱等指南可直接開啟。接店者可查設備規格、維修耗電與二手交易的比較方式。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [商用四門冰箱](https://takeovermeow.com.tw/guide/articles/commercial-four-door-fridge/) · [商用冰箱維修與耗電](https://takeovermeow.com.tw/guide/articles/commercial-fridge-maintenance-and-power/) |
 
 ## 2026-12-02
 
