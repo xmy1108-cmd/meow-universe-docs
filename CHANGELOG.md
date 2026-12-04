@@ -23,7 +23,7 @@
 | 鍋具喵 | 內容發布 | 公開 4 篇廚房紙巾與濕巾指南，幫助讀者依吸油、去油清潔、紙巾尺寸或微波標示選擇用品。 | [微波使用標示](https://cookwaremeow.com.tw/guides/kitchen-paper-towel-microwave-labels/) · [廚房紙巾尺寸](https://cookwaremeow.com.tw/guides/kitchen-paper-towel-sheet-sizes/) |
 | ESG喵 | 內容發布 | 公開 3 篇再生衛生紙指南，讀者可比較環保標章、FSC 標示、款式及用途。 | [環保標章與 FSC](https://esgmeow.com.tw/learn/eco-friendly-toilet-paper-labels/) · [再生衛生紙比較](https://esgmeow.com.tw/learn/recycled-toilet-paper-tradeoffs/) |
 | 商務中心喵 | 內容發布 | 公開 3 篇辦公室紙品採購指南，讀者可查擦手紙盒選擇、擦手紙批量採購，以及廣告面紙校稿與比價。 | [辦公室擦手紙採購](https://businesscentermeow.com.tw/articles/office-paper-hand-towel-bulk-buying/) · [廣告面紙訂購](https://businesscentermeow.com.tw/articles/custom-pocket-tissue-procurement/) |
-| 在日本喵（jpmeow.com.tw） | 內容發布 | 公開 2 篇赴日紙品指南，讀者可辨認日本捲筒衛生紙包裝，並查濕紙巾的手提與託運資訊。 | [日本捲筒衛生紙](https://jpmeow.com.tw/guide/japan-toilet-roll-package-guide/) · [濕紙巾赴日攜帶指南](https://jpmeow.com.tw/guide/wet-wipes-carry-on-japan/) |
+| TW2JP（jpmeow.com.tw） | 內容發布 | 公開 2 篇赴日紙品指南，讀者可辨認日本捲筒衛生紙包裝，並查濕紙巾的手提與託運資訊。 | [日本捲筒衛生紙](https://jpmeow.com.tw/guide/japan-toilet-roll-package-guide/) · [濕紙巾赴日攜帶指南](https://jpmeow.com.tw/guide/wet-wipes-carry-on-japan/) |
 | 台灣房地產喵 | 內容發布 | 公開 2 篇居家與交屋指南。讀者可查浴櫃衛生紙孔如何預留尺寸，以及透天厝交屋時如何確認化糞池位置。 | [浴櫃開孔指南](https://housemeow.com.tw/articles/bathroom-vanity-tissue-slot-dimensions/) · [透天厝交屋檢查](https://housemeow.com.tw/articles/townhouse-septic-tank-location/) |
 | 回收喵 | 內容發布 | 公開濕紙巾盒蓋再利用指南，讀者可查清理與黏貼做法，以及不適合再利用時的處理方式。 | [濕紙巾盒蓋再利用](https://recyclemeow.com.tw/articles/wet-wipe-lid-reuse/) |
 | 步道喵 | 內容發布 | 公開登山面紙選擇指南，整理隨身防潮、乾濕分裝及把垃圾帶下山的做法。 | [登山面紙指南](https://trailmeow.com.tw/articles/hiking-pocket-tissues/) |
