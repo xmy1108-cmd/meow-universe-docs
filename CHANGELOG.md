@@ -9,6 +9,21 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-05
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 研究專題 | 公開 ChatGPT 廣告專題，共 1 篇總覽與 4 篇分題。讀者可比較對話中的廣告配對、早期成效研究、台灣品牌投放準備，以及隱私控制與營收模式。 | [專題總覽](https://xmy.tw/articles/openai-chatgpt-ads) · [早期成效研究](https://xmy.tw/articles/openai-chatgpt-ads/ad-effectiveness) · [台灣投放指南](https://xmy.tw/articles/openai-chatgpt-ads/taiwan-playbook) |
+| XMY（xmy.tw） | 不動產工具 | 公開 2 項企業購置工具。讀者可分開輸入成交價與銀行鑑價，估算商辦、廠房或工業用地的自備現金，也可比較兩間廠房的淨高、搬運通道、電力和圖說。 | [企業購置自備款試算](https://xmy.tw/tools/commercial-property-down-payment) · [兩間廠房現勘比較表](https://xmy.tw/tools/factory-viewing-checklist) |
+| XMY（xmy.tw） | 產業研究 | 公開既有 AI 機房導入 800VDC 的分析。讀者可比較旁置電源櫃與整廳直流改造，核對可交付負載、維修空間及切換窗口。 | [800VDC 機房改造分析](https://xmy.tw/articles/ai-data-center-800vdc-retrofit) |
+| XMY（xmy.tw） | 查詢頁與網站地圖 | 12 月 5 日核對，前次收錄的 30 個建商工程進度明細網址已移出網站地圖，且逐一回傳找不到頁面。讀者仍可在查詢總覽搜尋 30 家建商、查看查核狀態並前往各建商的官方入口。 | [工程進度查詢總覽](https://xmy.tw/real-estate/construction-progress) · [網站地圖](https://xmy.tw/sitemap.xml) |
+| 喵宇宙共同平台 | MCP 工具與連線 | 公開 MCP 更新至 0.9.0，工具清單擴至 40 站、48 個唯讀工具，新增電費喵與商圈喵搜尋，幼兒喵內容工具也列出幼兒園查詢。AI 助理可繼續匿名連線，持 API 金鑰的用戶可使用對應的請求額度。 | [MCP 端點與工具表](https://mcp.xmy.tw/) · [連接器指南](https://mcp.xmy.tw/guides/how-to-connect-a-connector) |
+| Care喵 | 內容修訂與導覽 | 更新長照積分查詢與商業長照險 2 篇指南，讓讀者找到積分登入與課程進度的各自入口，並區分保單給付與政府長照補助。長照險與數位學習平台指南移入站方專欄文章網站地圖，沿用原網址。 | [長照積分查詢](https://caremeow.com.tw/articles/ltc-credits-query-guide/) · [長照險指南](https://caremeow.com.tw/articles/ltc-insurance-basics/) · [長照數位學習平台指南](https://caremeow.com.tw/articles/ltc-e-learning-platform-guide/) · [文章網站地圖](https://caremeow.com.tw/sitemap-owner-articles.xml) |
+| 停車喵 | 內容發布 | 公開停車費自動扣款失敗的補繳指南。讀者可用停車單號比對開單機關、銀行或代扣業者的紀錄，確認是否需要補繳。 | [自動扣款失敗與重複付款查詢](https://parkingmeow.com.tw/articles/parking-fee-auto-debit-failed-duplicate-payment/) |
+| 加油喵 | 內容發布 | 公開車隊加油卡發票對帳指南，方便管理者以車號、卡號末碼及交易日期勾稽油單、月結明細和發票，追查跨期或改付現金的差額。 | [車隊加油卡發票對帳](https://petrolmeow.com.tw/articles/fleet-fuel-card-invoice-reconciliation/) |
+| 卡牌喵 | 資料批次更新 | 資料透明頁新增 6 筆公開來源紀錄，累計 486 筆。讀者可查看來源與最近更新時間。 | [資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 5 日。讀者可核對首頁資料時間，並在事件列表回查來源與影響範圍。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-04
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -45,7 +60,7 @@
 | 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 474 筆。讀者可從資料透明頁確認來源及最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 3 日。讀者可查看資料時間，並沿事件列表核對個案範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
 | XMY（xmy.tw） | 研究發布 | 補登 8 篇建商工程進度揭露研究，含 30 家品牌建商總覽與 7 篇延伸文章。讀者可比較官網、屋主 App 與客服的資訊差異，並查預售屋工程進度的公開管道。 | [30 家建商揭露盤點](https://xmy.tw/articles/taiwan-builder-construction-progress-audit) · [預售屋查詢指南](https://xmy.tw/articles/presale-construction-progress-inquiry) |
-| 頂讓喵 | 指南內容與搜尋 | 公開指南網站地圖列有 20 篇標示 12 月 3 日的文章，抽查商用冰箱與烤箱等指南可直接開啟。接店者可查設備規格、維修耗電與二手交易的比較方式。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [商用四門冰箱](https://takeovermeow.com.tw/guide/articles/commercial-four-door-fridge/) · [商用冰箱維修與耗電](https://takeovermeow.com.tw/guide/articles/commercial-fridge-maintenance-and-power/) |
+| 頂讓喵 | 指南內容與搜尋 | 公開指南網站地圖列有 20 篇標示 12 月 3 日的文章，抽查商用冰箱與烤箱等指南可直接開啟。12 月 5 日補核另 10 篇正式頁，均標示 12 月 3 日發布，指南網站地圖合計 30 篇。讀者也可查營業用蒸烤箱、二手封口機，以及飲料店、小吃店與自助洗衣店的接手重點。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [商用四門冰箱](https://takeovermeow.com.tw/guide/articles/commercial-four-door-fridge/) · [商用冰箱維修與耗電](https://takeovermeow.com.tw/guide/articles/commercial-fridge-maintenance-and-power/) · [營業用蒸烤箱](https://takeovermeow.com.tw/guide/articles/commercial-combi-steam-oven-guide/) · [自助洗衣店接手指南](https://takeovermeow.com.tw/guide/articles/taking-over-a-self-service-laundry/) |
 
 ## 2026-12-02
 
