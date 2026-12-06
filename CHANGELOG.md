@@ -9,6 +9,25 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-06
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 研究導覽 | 在「觀點與研究」新增建築知識入口，集中建築獎項、建築師、營建工法與建材品牌四個系列。讀者可從得獎作品、設計者、施工做法或設備選擇進入相關內容。 | [觀點與研究](https://xmy.tw/insights) |
+| XMY（xmy.tw） | 營建工法研究 | 公開 114 篇營建工法解說及系列總覽。讀者可按結構、耐震、基礎、防水與工地查驗找文章，理解各工法的用途與查核重點。 | [營建工法總覽](https://xmy.tw/articles/construction-methods-guide) · [耐震、制震與隔震](https://xmy.tw/articles/construction-seismic-damping-isolation) · [建築防水](https://xmy.tw/articles/construction-waterproofing-overview) |
+| XMY（xmy.tw） | 建材品牌研究 | 公開 95 篇建材設備品牌介紹及系列總覽。讀者可依衛浴、廚具、家電、門窗或電梯查品牌、產品線與台灣官方查詢入口。 | [建材設備品牌總覽](https://xmy.tw/articles/building-material-brands-guide) · [TOTO 衛浴](https://xmy.tw/articles/brand-toto) · [YKK AP 門窗](https://xmy.tw/articles/brand-ykk-ap) |
+| XMY（xmy.tw） | 商用不動產研究 | 商用不動產地圖新增兩篇研究，系列入口增為 12 篇。讀者可用成交資料比較桃園成品廠房與工業地自建，也可用示範試算拆開辦公室買進與租用的成本。 | [桃園廠房與工業地比較](https://xmy.tw/articles/taoyuan-hsinchu-industrial-land-2026) · [辦公室買租比較](https://xmy.tw/articles/office-buy-vs-lease-taiwan) · [觀點與研究](https://xmy.tw/insights) |
+| 里長喵 | 功能發布 | 公開里長日常服務工具箱，依七類里務情境整理 25 個工具。里辦可從公告、報修、活動、關懷、防災與行政等情境找工具，涉及里民資料的工具標明資料只留在使用的裝置。 | [里長工具箱](https://villagemeow.com.tw/tools/) · [公告海報](https://villagemeow.com.tw/tools/poster/) · [報修紀錄](https://villagemeow.com.tw/tools/repairs/) · [防災編組](https://villagemeow.com.tw/tools/disaster-sop/) |
+| 里長喵 | 內容發布 | 公開 2 篇村里服務指南，說明清寒證明申請前如何確認收件單位要求，以及報修、急難救助或消毒通知應找里長、里幹事還是鄰長。 | [清寒證明申請](https://villagemeow.com.tw/articles/poverty-certificate-application/) · [里長、里幹事與鄰長分工](https://villagemeow.com.tw/articles/village-chief-clerk-neighborhood-chief-differences/) |
+| 里長喵 | 選舉查詢導覽 | 選舉總覽更新頁名與導覽，把正式當選公告、各村里得票和現任里長名冊的入口列在頁首。讀者可分別查看當選資料、開票結果與現任聯絡資訊。 | [2026 村里長選舉結果](https://villagemeow.com.tw/election/2026/) |
+| 里長喵 | 版面與操作 | 調整首頁查址、行政區村里名錄與村里政見的版面。手機先顯示查址表單，鍵盤焦點更清楚，長文及表格也較容易閱讀。 | [里長喵首頁](https://villagemeow.com.tw/) · [村里頁範例](https://villagemeow.com.tw/village/68000020048-village/) |
+| 里長喵 | 廣告版位 | 公開頁面的手動廣告版位改為最多 3 個，第一個放在首屏下方，短內容減少版位。讀者可先使用首屏查詢，再往下讀內容。 | [里長喵首頁](https://villagemeow.com.tw/) · [村里頁範例](https://villagemeow.com.tw/village/68000020048-village/) |
+| Care喵 | 網站地圖 | 將原先獨立列出的 98 篇長照文章集中到同一份文章網站地圖，合併後列有 137 篇。失智篩檢、巴氏量表等既有指南仍可用原網址閱讀。 | [總網站地圖](https://caremeow.com.tw/sitemap.xml) · [文章網站地圖](https://caremeow.com.tw/sitemap-owner-articles.xml) · [失智篩檢指南](https://caremeow.com.tw/articles/ad8-dementia-screening/) |
+| 診所喵 | 網址與網站地圖 | 醫師院所子地圖移出 1 個舊網址，該頁目前回傳 404。讀者可從醫師名錄重新查詢院所或醫師資料。 | [醫師名錄](https://clinicmeow.com.tw/doctors/) · [醫師院所網站地圖](https://clinicmeow.com.tw/sitemap-doctor-hubs.xml) |
+| 台灣房地產喵 | 網站地圖 | 指南網站地圖移出「都市計畫使用分區查詢」網址。文章仍可從原網址開啟，讀者可繼續循指南查土地用途與官方入口。 | [指南網站地圖](https://housemeow.com.tw/sitemap-guide.xml) · [使用分區查詢指南](https://housemeow.com.tw/guide/urban-zoning-land-use-query/) |
+| 卡牌喵 | 資料批次更新 | 資料透明頁新增 6 筆公開來源紀錄，累計 492 筆。讀者可核對來源與最近更新時間。 | [資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 6 日。讀者可核對首頁資料時間，並從事件列表回查來源與影響範圍。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-05
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -60,7 +79,7 @@
 | 卡牌喵 | 資料批次更新 | 新增 6 筆公開來源紀錄，累計 474 筆。讀者可從資料透明頁確認來源及最近更新時間。 | [卡牌資料來源與更新狀態](https://cardmeow.com.tw/sources) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 3 日。讀者可查看資料時間，並沿事件列表核對個案範圍與來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
 | XMY（xmy.tw） | 研究發布 | 補登 8 篇建商工程進度揭露研究，含 30 家品牌建商總覽與 7 篇延伸文章。讀者可比較官網、屋主 App 與客服的資訊差異，並查預售屋工程進度的公開管道。 | [30 家建商揭露盤點](https://xmy.tw/articles/taiwan-builder-construction-progress-audit) · [預售屋查詢指南](https://xmy.tw/articles/presale-construction-progress-inquiry) |
-| 頂讓喵 | 指南內容與搜尋 | 公開指南網站地圖列有 20 篇標示 12 月 3 日的文章，抽查商用冰箱與烤箱等指南可直接開啟。12 月 5 日補核另 10 篇正式頁，均標示 12 月 3 日發布，指南網站地圖合計 30 篇。讀者也可查營業用蒸烤箱、二手封口機，以及飲料店、小吃店與自助洗衣店的接手重點。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [商用四門冰箱](https://takeovermeow.com.tw/guide/articles/commercial-four-door-fridge/) · [商用冰箱維修與耗電](https://takeovermeow.com.tw/guide/articles/commercial-fridge-maintenance-and-power/) · [營業用蒸烤箱](https://takeovermeow.com.tw/guide/articles/commercial-combi-steam-oven-guide/) · [自助洗衣店接手指南](https://takeovermeow.com.tw/guide/articles/taking-over-a-self-service-laundry/) |
+| 頂讓喵 | 指南內容與搜尋 | 公開指南網站地圖列有 20 篇標示 12 月 3 日的文章，抽查商用冰箱與烤箱等指南可直接開啟。12 月 5 日補核另 10 篇正式頁，均標示 12 月 3 日發布，指南網站地圖當時合計 30 篇。12 月 6 日再核對 10 篇同日發布的指南，網站地圖合計 40 篇，補充咖啡店接手、咖啡機選擇、營業用冰箱膠條及排煙設備等主題。讀者也可查營業用蒸烤箱、二手封口機，以及飲料店、小吃店與自助洗衣店的接手重點。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [商用四門冰箱](https://takeovermeow.com.tw/guide/articles/commercial-four-door-fridge/) · [商用冰箱維修與耗電](https://takeovermeow.com.tw/guide/articles/commercial-fridge-maintenance-and-power/) · [營業用蒸烤箱](https://takeovermeow.com.tw/guide/articles/commercial-combi-steam-oven-guide/) · [自助洗衣店接手指南](https://takeovermeow.com.tw/guide/articles/taking-over-a-self-service-laundry/) · [咖啡店接手指南](https://takeovermeow.com.tw/guide/articles/taking-over-a-coffee-shop/) · [餐廳排煙設備](https://takeovermeow.com.tw/guide/articles/restaurant-exhaust-hood-when-taking-over/) |
 
 ## 2026-12-02
 
