@@ -9,6 +9,55 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-09
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| 頂讓喵 | 功能發布 | 上線社團頂讓總覽、地區與案件詳情。讀者可依地區、業態及預算找店，查看原刊日期、待確認條件，並把個案金額帶入接手成本試算。 | [社團頂讓資訊](https://takeovermeow.com.tw/community/) · [新北案件](https://takeovermeow.com.tw/community/region/new-taipei/) · [接手成本試算](https://takeovermeow.com.tw/tools/finance.html) |
+| 頂讓喵 | 內容發布 | 新增店面頂讓刊登費指南，整理 4 個平台的收費與免費找店管道，方便店主比較刊登成本。 | [店面頂讓刊登費比較](https://takeovermeow.com.tw/guide/articles/store-takeover-listing-fees/) |
+| 交通喵 | 內容修訂 | 更新高鐵早鳥票指南的摘要、購票步驟及適用車次表入口。讀者可先查購票期限，再比對折扣票與退換規則。 | [高鐵早鳥票指南](https://twtransitmeow.com.tw/articles/hsr-early-bird-ticket-guide/) |
+| 關係喵 | 網址轉址 | 7 個舊主題頁及 2 個舊分類入口新增 301，含有無結尾斜線的版本。讀者從舊連結可直接到同主題文章或文章總覽。 | [忽冷忽熱舊網址](https://relationmeow.com.tw/theories/intermittent-reinforcement/) · [冷靜期與冷暴力舊網址](https://relationmeow.com.tw/comparisons/cooling-off-vs-silent-treatment/) |
+| 星座喵 | 網址轉址 | 核對舊搜尋、運勢與指南入口已回傳 301。讀者可從舊書籤進入星座資料、知識文或原主題的說明頁。 | [舊搜尋入口](https://zodiacmeow.com.tw/search) · [上升星座舊指南](https://zodiacmeow.com.tw/guides/rising-sign-after-thirty) |
+| 地址喵 | 查詢修復 | 核對地址查詢的搜尋資料、樣式與解析程式等 8 個公開資源已能讀取，首頁可載入地址查詢所需的資源。 | [地址查詢](https://addressmeow.com.tw/) · [搜尋資料](https://addressmeow.com.tw/data/search.json) |
+| 修繕喵 | 查詢與工具 | 核對首頁業者查詢及 4 個修繕工具已加入情境選項、比較指引或來源說明。讀者可依修繕情境查業者、對齊報價欄位，並準備委託前的檢查清單。 | [業者查詢](https://fixmeow.com.tw/) · [報價比較](https://fixmeow.com.tw/tools/quote-compare/) · [委託前檢查](https://fixmeow.com.tw/tools/hire-checklist/) |
+| 海況喵 | 首頁查詢工具 | 首頁的海點篩選加入浮潛、衝浪、親子看海、釣魚及東北角 5 個情境，並補上比較步驟和來源，讀者可先依活動縮小候選地點。 | [海點篩選](https://oceanmeow.com.tw/) |
+| 里長喵 | 人口資料與村里導覽 | 核對村里頁新增 115 年 10 月的年齡分層，可比較本里與行政區、縣市、全國。抽查的村里頁也將下一任里長、里辦公處與服務入口移到頁面前段。 | [村里頁範例](https://villagemeow.com.tw/village/68000020048-village/) · [另一村里範例](https://villagemeow.com.tw/village/68000060004-village/) |
+| XMY（xmy.tw） | 生活行事曆與搜尋 | 核對 1 月 9 日、13 日、17 日的 3 個行事曆日期頁已退出網站地圖並標為 noindex。讀者仍可循原網址查看低溫、春節車票及學測主題。 | [網站地圖](https://xmy.tw/sitemap.xml) · [1 月 9 日](https://xmy.tw/insights/calendar/01-09) · [1 月 13 日](https://xmy.tw/insights/calendar/01-13) · [1 月 17 日](https://xmy.tw/insights/calendar/01-17) |
+| TW2JP（jpmeow.com.tw） | 網站地圖 | 本次核對網站地圖除新增日本生活行事曆，也補列 105 筆既有指南及相關頁面。讀者可查在日報警、救護通報、銀行開戶及居留手續等主題。 | [網站地圖](https://jpmeow.com.tw/sitemap.xml) · [日本 110 報警](https://jpmeow.com.tw/guide/japan-110-police-call-public-phone-check/) · [銀行開戶文件](https://jpmeow.com.tw/guide/japan-bank-account-opening-documents-check/) |
+| 考試喵 | 網站地圖 | 舊文章子地圖補列英聽、學測應考、申請入學時程及寒假日期 4 篇既有指南。讀者可由正式文章核對考程與應備資訊。 | [文章網站地圖](https://exammeow.com.tw/sitemap-daily-content-2026-11-08.xml) · [學測應考清單](https://exammeow.com.tw/articles/116-gsat-exam-checklist/) |
+| 匹克球喵 | 活動網站地圖 | 網站地圖移出已結束的 2026 星動盃明星匹克球公益賽。原活動頁仍可查日期、場地與來源。 | [活動頁](https://pickleballmeow.com.tw/events/starlight-charity-cup-2026) · [網站地圖](https://pickleballmeow.com.tw/sitemap.xml) |
+| 卡牌喵 | 資料批次更新 | 資料透明頁截至 12 月 9 日列出 510 筆公開來源紀錄，較 12 月 6 日多 18 筆。讀者可核對資料來源及最新更新時間。 | [資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 9 日。讀者可核對資料時間，並循事件列表查看來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
+## 2026-12-08
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 收錄 5 則當日發表的外媒專家問答，涵蓋電商顧客回饋、營運例外、分析知識交接與軟體交付安全。讀者可從媒體頁回查出版方原文。 | [國際媒體](https://xmy.tw/international-media) · [營運例外問答](https://cooinsider.com/qa/how-operations-leaders-handle-exceptions-without-losing-consistency/#answer15) · [分析知識交接問答](https://informaticsmagazine.com/qa/how-analytics-teams-preserve-critical-business-knowledge/#answer14) |
+| XMY（xmy.tw） | 生活行事曆工具 | 公開 2027 台灣互動行事曆與 29 項站群行事曆選用指南。讀者可疊看政府機關、勞工、學生或農曆圖層，找假期交集、錯峰平日，並依需求選擇訂閱。 | [2027 台灣行事曆](https://xmy.tw/insights/calendar/taiwan-holidays-2027) · [站群行事曆指南](https://xmy.tw/articles/meow-calendar-subscribe-guide-2027) |
+| 政府喵 | 行事曆 | 公開可訂閱的 2027 國定假日與連假行事曆，方便讀者查補假日期及安排行程。 | [國定假日與連假行事曆](https://govmeow.com.tw/calendar/) |
+| 勞工喵 | 行事曆與內容 | 公開 2027 勞工行事曆及一篇勞工新制指南。讀者可查勞保調薪通知與投保期限。 | [勞工行事曆](https://labormeow.com.tw/calendar/) · [勞保調薪通知指南](https://labormeow.com.tw/articles/labor-calendar-2027-key-dates-insured-salary-notice/) |
+| 稅務喵 | 行事曆與內容 | 公開 2027 稅務行事曆及稅務期限順延指南，方便讀者查看報稅繳稅日期及遇休假時如何核對期限。 | [稅務行事曆](https://taxmeow.com.tw/tax-calendar/) · [稅務期限順延指南](https://taxmeow.com.tw/articles/tax-deadline-holiday-shift-2027/) |
+| 發票喵 | 行事曆 | 公開 2027 統一發票開獎與領獎期限行事曆，提供可訂閱的期別提醒入口。 | [發票行事曆](https://receiptmeow.com.tw/calendar/) |
+| 喵宇宙共同平台 | 跨站市場行事曆 | 台股喵、美股喵、日股喵及中國股市喵公開 4 個 2027 行事曆。讀者可分市場查休市及財報、央行會議或港股通相關日期。 | [台股](https://twstockmeow.com.tw/calendar/) · [美股](https://usstockmeow.com.tw/calendar/) · [日股](https://jpstockmeow.com.tw/calendar/2027/) · [中國股市](https://cnstockmeow.com.tw/calendar/) |
+| TW2JP（jpmeow.com.tw） | 行事曆 | 公開 2027 日本生活行事曆，方便讀者比對日本祝日、年末年始與申報期間。 | [日本生活行事曆](https://jpmeow.com.tw/calendar/) |
+| AI 加拿大 | 行事曆 | 公開 2027 加拿大假日與報稅行事曆，供讀者安排跨地行程並查報稅相關日期。 | [加拿大假日與報稅行事曆](https://canadameow.com.tw/calendar/) |
+| 幼兒喵 | 查詢修復 | 幼兒園安全查詢入口恢復。家長可從首頁重新進入，核對裁罰事由、評鑑警示及資料來源。 | [幼兒園安全查詢](https://kidsmeow.com.tw/safety/) |
+| 里長喵 | 選舉與地方服務內容 | 公開 20 篇地方選舉與村里服務指南，涵蓋縣市議員與鄉鎮市長當選名單、里長上任交接、里幹事分工及議員服務處。 | [里長喵網站地圖](https://villagemeow.com.tw/sitemap-static.xml) · [新任里長交接](https://villagemeow.com.tw/articles/new-village-chief-first-30-days/) · [縣市議員當選名單](https://villagemeow.com.tw/articles/city-councilor-winners-lookup-2026/) |
+| 里長喵 × 垃圾車喵 | 跨站查詢轉址 | 里長喵的垃圾車查詢舊入口改以 301 直達垃圾喵地區總覽，工具箱和村里頁也改為直連。讀者可從地區總覽選縣市查清運資訊。 | [里長工具箱](https://villagemeow.com.tw/tools/) · [垃圾喵地區總覽](https://garbagemeow.com.tw/areas) |
+
+## 2026-12-07
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 收錄 5 則當日發表的外媒專家問答，涵蓋旺季客服、公關應對、團隊目標、事故回應及軟體交付品質。讀者可由媒體頁前往原文。 | [國際媒體](https://xmy.tw/international-media) · [事故回應問答](https://ctosync.com/qa/improving-software-engineering-incident-response/#answer8) · [軟體交付問答](https://techmagazine.io/qa/balancing-speed-and-quality-in-software-releases/#answer11) |
+| 喵宇宙共同平台 | 專欄入口修復 | XMY 的專欄入口已可開啟，讀者可以找既有採訪文章。同批核對地址喵、卡牌喵、商圈喵等 16 個子站的專欄目錄也已可開啟。 | [XMY 專欄](https://xmy.tw/columns/) · [地址喵專欄](https://addressmeow.com.tw/columns/) · [卡牌喵專欄](https://cardmeow.com.tw/columns/) · [商圈喵專欄](https://shoppingareameow.com.tw/columns/) |
+| 廟宇喵 | 參拜指南與神明導覽 | 文章總覽加入四類參拜導覽，網站地圖新增 12 篇文章及 4 個神明主題入口。讀者可依時令、祈福、參拜文化或主祀神明，查安太歲、過年拜財神及祭改等內容。 | [參拜文章總覽](https://templemeow.com.tw/articles/) · [安太歲指南](https://templemeow.com.tw/articles/2027-an-taisui-guide/) · [神明主題地圖](https://templemeow.com.tw/sitemap-topic-pages.xml) |
+| 廟宇喵 | 時令工具與資料標示 | 公開 7 筆 2027 拜拜時令的可下載日曆，並在相關導覽標明廟宇數字的主祀口徑。讀者可將尾牙、春節及元宵等日期加入個人日曆。 | [時令日期與日曆](https://templemeow.com.tw/festival/) · [下載日曆](https://templemeow.com.tw/calendar/2027-temple-dates.ics) |
+| 台灣房地產喵 | 跨站延伸閱讀 | 交屋驗收與預售屋契約審閱 2 篇指南各加入一則 XMY 研究連結。讀者可延伸查交屋前的工程確認項目及建築工程保固。 | [交屋驗收清單](https://housemeow.com.tw/guide/handover-acceptance-checklist/) · [預售屋契約審閱](https://housemeow.com.tw/guide/presale-contract-review-guide/) |
+| 科技執法喵 | 文章修訂與搜尋 | 更新酒駕與駕照過期 2 篇指南的速答與常見問答，並納入網站地圖。讀者可在原網址核對適用條件與官方來源。 | [酒駕指南](https://speedingmeow.com.tw/articles/drunk-driving-penalties/) · [駕照換發指南](https://speedingmeow.com.tw/articles/expired-driver-license-renewal/) · [網站地圖](https://speedingmeow.com.tw/sitemap.xml) |
+| 商圈喵 | 文章版面修復 | 文章內表格改為靠左、可換行，窄螢幕可橫向捲動。讀者在手機上可查看原先被截掉的欄位。 | [商圈喵文章網站地圖](https://shoppingareameow.com.tw/sitemap.xml) · [公開表格樣式](https://shoppingareameow.com.tw/media/design/site.a3ee511264be.css) |
+
 ## 2026-12-06
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -42,6 +91,7 @@
 | 加油喵 | 內容發布 | 公開車隊加油卡發票對帳指南，方便管理者以車號、卡號末碼及交易日期勾稽油單、月結明細和發票，追查跨期或改付現金的差額。 | [車隊加油卡發票對帳](https://petrolmeow.com.tw/articles/fleet-fuel-card-invoice-reconciliation/) |
 | 卡牌喵 | 資料批次更新 | 資料透明頁新增 6 筆公開來源紀錄，累計 486 筆。讀者可查看來源與最近更新時間。 | [資料來源與更新狀態](https://cardmeow.com.tw/sources) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 5 日。讀者可核對首頁資料時間，並在事件列表回查來源與影響範圍。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 補登 CIO Grid 公開的數位轉型專家問答。讀者可從國際媒體頁回查企業導入前如何辨認目標及避免重工。 | [國際媒體](https://xmy.tw/international-media) · [CIO Grid 問答](https://ciogrid.com/qa/whats-the-biggest-mistake-in-digital-transformation-25-lessons-to-avoid-setbacks/#answer16) |
 
 ## 2026-12-04
 
