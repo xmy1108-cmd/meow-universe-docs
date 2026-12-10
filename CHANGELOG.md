@@ -9,6 +9,18 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-10
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 建商研究 | 公開台灣 30 家建商發展史與創辦人總覽，以及 30 篇個別建商沿革。讀者可依公司設立日期、起家背景、上市櫃身分及公開交棒紀錄比較，也可從總覽進入各家文章。 | [30 家建商研究總覽](https://xmy.tw/research/builder-founder-history-taiwan-2026) · [亞昕建設沿革](https://xmy.tw/articles/taiwan-builder-history-yashin) · [冠德建設沿革](https://xmy.tw/articles/taiwan-builder-history-kindom) |
+| XMY（xmy.tw） | 日本不動產內容 | 公開 3 篇日本不動產指南，分別整理民泊代管費與屋主實收、別墅自用及出租的現金流比較，以及人在台灣辦理日本房產繼承登記所需的文件與委託步驟。 | [民泊代管費比較](https://xmy.tw/articles/japan-minpaku-management-fee-owner-payout) · [日本別墅現金流](https://xmy.tw/articles/japan-villa-investment-cash-flow) · [日本房產繼承登記](https://xmy.tw/articles/japan-property-inheritance-registration-taiwan) |
+| XMY（xmy.tw） | 行事曆功能 | 2027 台灣互動行事曆新增「連假」圖層與下次放假倒數。讀者可切換查看三天以上連假，或把寒暑假與勞工休假疊在同一張月曆比較。 | [2027 台灣互動行事曆](https://xmy.tw/insights/calendar/taiwan-holidays-2027) |
+| 頂讓喵 | 社團案件資料更新 | 社團頂讓總覽的公開案件數從 168 增至 194 筆。讀者可用原有的地區、業態及預算篩選查看更新後的案件，並回查各筆原刊日期與承接狀態。 | [社團頂讓總覽](https://takeovermeow.com.tw/community/) |
+| 運動喵 | 專欄與網站地圖 | 專欄入口更新為專欄作家目錄，並在 robots.txt 新增專欄網站地圖。讀者可從目錄查看專欄的公開刊登狀態。 | [專欄作家目錄](https://sportmeow.com.tw/columns/) · [網站地圖宣告](https://sportmeow.com.tw/robots.txt) · [專欄網站地圖](https://sportmeow.com.tw/sitemap-columns.xml) |
+| 卡牌喵 | 資料批次更新 | 資料透明頁新增 6 筆公開來源紀錄，累計 516 筆。讀者可核對資料來源與最近更新時間。 | [資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 10 日。讀者可查看資料時間，並從事件列表核對來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-09
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -51,7 +63,7 @@
 | 站點 | 分類 | 更新 | 公開來源 |
 | --- | --- | --- | --- |
 | XMY（xmy.tw） | 國際媒體與專家問答 | 收錄 5 則當日發表的外媒專家問答，涵蓋旺季客服、公關應對、團隊目標、事故回應及軟體交付品質。讀者可由媒體頁前往原文。 | [國際媒體](https://xmy.tw/international-media) · [事故回應問答](https://ctosync.com/qa/improving-software-engineering-incident-response/#answer8) · [軟體交付問答](https://techmagazine.io/qa/balancing-speed-and-quality-in-software-releases/#answer11) |
-| 喵宇宙共同平台 | 專欄入口修復 | XMY 的專欄入口已可開啟，讀者可以找既有採訪文章。同批核對地址喵、卡牌喵、商圈喵等 16 個子站的專欄目錄也已可開啟。 | [XMY 專欄](https://xmy.tw/columns/) · [地址喵專欄](https://addressmeow.com.tw/columns/) · [卡牌喵專欄](https://cardmeow.com.tw/columns/) · [商圈喵專欄](https://shoppingareameow.com.tw/columns/) |
+| 喵宇宙共同平台 | 專欄入口修復 | XMY 的專欄入口已可開啟，讀者可以找既有採訪文章。同批核對地址喵、卡牌喵、商圈喵等 16 個子站的專欄目錄也已可開啟。12 月 10 日複查確認塔羅喵專欄目錄也可開啟。 | [XMY 專欄](https://xmy.tw/columns/) · [地址喵專欄](https://addressmeow.com.tw/columns/) · [卡牌喵專欄](https://cardmeow.com.tw/columns/) · [商圈喵專欄](https://shoppingareameow.com.tw/columns/) · [塔羅喵專欄](https://tarotmeow.com.tw/columns/) |
 | 廟宇喵 | 參拜指南與神明導覽 | 文章總覽加入四類參拜導覽，網站地圖新增 12 篇文章及 4 個神明主題入口。讀者可依時令、祈福、參拜文化或主祀神明，查安太歲、過年拜財神及祭改等內容。 | [參拜文章總覽](https://templemeow.com.tw/articles/) · [安太歲指南](https://templemeow.com.tw/articles/2027-an-taisui-guide/) · [神明主題地圖](https://templemeow.com.tw/sitemap-topic-pages.xml) |
 | 廟宇喵 | 時令工具與資料標示 | 公開 7 筆 2027 拜拜時令的可下載日曆，並在相關導覽標明廟宇數字的主祀口徑。讀者可將尾牙、春節及元宵等日期加入個人日曆。 | [時令日期與日曆](https://templemeow.com.tw/festival/) · [下載日曆](https://templemeow.com.tw/calendar/2027-temple-dates.ics) |
 | 台灣房地產喵 | 跨站延伸閱讀 | 交屋驗收與預售屋契約審閱 2 篇指南各加入一則 XMY 研究連結。讀者可延伸查交屋前的工程確認項目及建築工程保固。 | [交屋驗收清單](https://housemeow.com.tw/guide/handover-acceptance-checklist/) · [預售屋契約審閱](https://housemeow.com.tw/guide/presale-contract-review-guide/) |
