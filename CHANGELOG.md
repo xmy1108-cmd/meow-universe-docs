@@ -9,6 +9,20 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-11
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 數位營運內容 | 公開 8 篇數位營運實務指南。讀者可核對 GA4 與 Search Console 的統計差異、處理部分退款及電子報 UTM，也可檢查商品預購與變體、網站搬遷轉址和網址收錄。 | [搜尋流量對帳](https://xmy.tw/articles/ga4-organic-sessions-search-console-clicks-reconciliation) · [部分退款對帳](https://xmy.tw/articles/ga4-ecommerce-partial-refund-order-reconciliation) · [商品變體與 SKU](https://xmy.tw/articles/merchant-center-variant-sku-parent-group-id) · [網站搬遷轉址](https://xmy.tw/articles/site-move-redirect-mapping-content-qa) |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 中、英、日文媒體頁補收 12 月 9 日刊出的 2 則專家問答，談如何用零售顧客回饋驗證需求，以及軟體團隊在上線前如何檢查 AI 產出。讀者可直接查閱出版方原文。 | [國際媒體](https://xmy.tw/international-media) · [零售顧客回饋](https://retailingcentral.com/qa/how-retail-teams-turn-customer-feedback-into-better-experiences/#answer15) · [軟體團隊的 AI 使用](https://techmagazine.io/qa/responsible-artificial-intelligence-use-in-software-teams/#answer9) |
+| 政府喵 | 首頁導覽與試算 | 首頁將補助查詢、租金補貼與證件申辦列為主要入口，並推出節能家電試算。讀者可依生活情境查補助資格與應備文件，也可按冷氣、冰箱或除濕機分別核對估算條件。 | [政府喵首頁](https://govmeow.com.tw/) · [補助查詢](https://govmeow.com.tw/subsidy/) · [節能家電試算](https://govmeow.com.tw/tools/energy-appliance-subsidy/) |
+| 充電喵 | 內容發布 | 公開台灣 CCS1 與 CCS2 快充指南。讀者可在選充電站或轉接頭前，核對車端接頭、充電設備與相容條件。 | [CCS1 與 CCS2 快充指南](https://chargingmeow.com.tw/articles/ccs1-ccs2-coexist-taiwan-adapter-decision/) |
+| 鍋具喵 | 內容發布 | 公開 2 篇鍋具使用與收納指南，說明替換可拆式鍋柄前怎麼對型號與限制，以及如何堆疊平底鍋與玻璃蓋以減少刮傷。 | [可拆式鍋柄相容性](https://cookwaremeow.com.tw/guides/detachable-pan-handle-compatibility/) · [平底鍋堆疊指南](https://cookwaremeow.com.tw/guides/stack-pans-without-scratches/) |
+| 垃圾車喵 | 內容修訂 | 更新環境部全國垃圾車清運路線查詢指南，以板橋路線為例，說明如何按縣市、行政區或路線序號找到站點，並分開核對一般垃圾、廚餘與資源回收的時間。 | [全國垃圾車清運路線查詢指南](https://garbagemeow.com.tw/articles/moenv-hwms-route-query/) |
+| 卡牌喵 | 網址與搜尋 | 公開兩份搜尋清理網站地圖，分別列出 1,214 個已移除網址與 51 個仍可瀏覽但標示不納入搜尋索引的頁面。抽查移除網址回傳 410，讀者可由卡牌資料庫重新查找現有卡牌。 | [已移除網址清單](https://cardmeow.com.tw/cleanup-410.xml) · [不索引網址清單](https://cardmeow.com.tw/cleanup-noindex.xml) · [卡牌資料庫](https://cardmeow.com.tw/cards) |
+| 卡牌喵 | 資料批次更新 | 資料透明頁新增 6 筆公開來源紀錄，累計 522 筆。讀者可查來源與最近更新時間。 | [資料來源與更新狀態](https://cardmeow.com.tw/sources) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 11 日。讀者可核對資料時間，並從事件列表追溯來源。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-10
 
 | 站點 | 分類 | 更新 | 公開來源 |
