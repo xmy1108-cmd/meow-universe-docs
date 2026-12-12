@@ -9,6 +9,19 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-12
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 中、英、日文媒體頁補收 ToolsGavel 於 12 月 11 日刊出的 AI 文字偵測調查。讀者可查閱原始問答，了解偵測分數出現誤判時如何再核對。 | [XMY 國際媒體](https://xmy.tw/international-media) · [ToolsGavel 原文](https://toolsgavel.com/research/ai-detectors-false-positives-2026/#ming-yuan-xie) |
+| 補助申辦喵（原政府喵） | 站點更名 | govmeow.com.tw 的首頁、關於頁與部分指南已採用「補助申辦喵」。讀者可沿用原網址查補助、證件及承辦機關；關於頁標示原站名與營運者。 | [首頁](https://govmeow.com.tw/) · [關於補助申辦喵](https://govmeow.com.tw/about/) · [政府服務導航](https://govmeow.com.tw/guide/) |
+| 喵宇宙共同平台 | MCP 工具與公開索引 | MCP 更新至 0.10.0，涵蓋 42 站、50 個唯讀工具。新增高爾夫喵球場搜尋及 Care喵長照機構搜尋，AI 助理可按名稱、地區或地址關鍵字查找，並帶讀者回到原站詳情。兩站也提供可直接讀取的公開搜尋索引。 | [MCP 工具表](https://mcp.xmy.tw/) · [版本與站點資訊](https://mcp.xmy.tw/.well-known/mcp.json) · [高爾夫喵公開索引](https://golfmeow.com.tw/data/search.json) · [Care喵公開索引](https://caremeow.com.tw/data/search.json) |
+| 充電喵 | 內容發布 | 公開 19 篇電動車充電指南，涵蓋車款與接頭規格、費率與閒置費、首次充電準備及長途路線。讀者可按車款核對相容設備、拆算充電與停車成本，或安排途中補電。 | [充電喵網站地圖](https://chargingmeow.com.tw/sitemap.xml) · [熱門車款快充規格](https://chargingmeow.com.tw/articles/popular-ev-fast-charging-specs-taiwan-2026/) · [公共快充費率比較](https://chargingmeow.com.tw/articles/public-fast-charging-operator-rates-2026-comparison/) · [台北到高雄補電規劃](https://chargingmeow.com.tw/articles/taipei-kaohsiung-ev-road-trip-charging-route/) |
+| 充電喵 | 搜尋索引 | 公開搜尋清理網站地圖，列出 13 個仍可直接瀏覽並標示 `noindex, follow` 的場站頁。讀者可沿用場站網址查看地址、充電設備與收費資訊。 | [搜尋清理網站地圖](https://chargingmeow.com.tw/sitemap-noindex-cleanup.xml) · [土庫停車場範例](https://chargingmeow.com.tw/place/ch205f2af1be/) |
+| 里長喵 | 村里頁與跨站導覽 | 部分村里頁新增「本里生活資源」區塊，依村里列出診所、長照、幼兒、停車或回收等在地資源。讀者可從村里頁查看資源類型與距離，並直接前往各站的詳細頁。 | [宜蘭礁溪龍潭村](https://villagemeow.com.tw/village/10002050016-village/) · [新竹竹北北崙里](https://villagemeow.com.tw/village/10004010024-village/) · [苗栗市建功里](https://villagemeow.com.tw/village/10005010002-village/) · [臺南中西大涼里](https://villagemeow.com.tw/village/67000370031-village/) |
+| 沙龍喵 | 首頁與預約導覽 | 首頁將找店家、最新美業知識及預約指南集中在前段。讀者可先依地區與服務找店家，也可提早查第一次做光療、接睫毛或簽美容契約前要核對的事項。 | [沙龍喵首頁](https://salonmeow.com.tw/) · [美業知識庫](https://salonmeow.com.tw/articles/) · [美容定型化契約指南](https://salonmeow.com.tw/articles/beauty-std-contract-must-include-and-scope/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 12 日，讀者可在查食品、業者及食安事件時核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-11
 
 | 站點 | 分類 | 更新 | 公開來源 |
