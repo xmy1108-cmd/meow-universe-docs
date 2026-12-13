@@ -9,6 +9,19 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-13
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 內容發布 | 公開 5 篇實務指南，涵蓋 AI Agent 成效、資料來源中斷時的顯示策略、地端 AI 客服外撥、裝潢搬家與頂讓報價，以及搜尋流量下滑排查。讀者可用文章的指標與清單核對成本、資料時效和異常範圍。 | [AI Agent 成效指標](https://xmy.tw/articles/ai-agent-effectiveness-metrics) · [資料來源中斷時的處理](https://xmy.tw/articles/data-source-cache-fallback-display) · [AI 客服外撥](https://xmy.tw/articles/on-premise-ai-outbound-call-cost-privacy-compliance) · [報價查核清單](https://xmy.tw/articles/quotation-checklist-renovation-moving-transfer) · [搜尋流量排查](https://xmy.tw/articles/search-traffic-drop-first-day-checklist) |
+| 幼兒喵 | 內容發布 | 公開 5 篇幼兒園指南，說明公幼招生順位、準公共收費、班級人數與師生比、離園退費，以及園所如何規劃線上說明會。家長可在登記或轉園前查核，園所可參考說明會安排。 | [文章網站地圖](https://kidsmeow.com.tw/sitemap-articles.xml) · [公幼招生登記](https://kidsmeow.com.tw/articles/public-kindergarten-admission-lottery-guide/) · [師生比與班級人數](https://kidsmeow.com.tw/articles/kindergarten-class-size-teacher-ratio/) · [離園退費](https://kidsmeow.com.tw/articles/kindergarten-refund-transfer-guide/) |
+| 幼兒喵 | 查詢入口修復 | 恢復運動教練與幼兒園安全資訊的 2 個原網址。家長可從指南前往官方來源查核教練證照、不適任資訊、教保機構資料及裁罰公告。 | [運動教練查詢指南](https://kidsmeow.com.tw/coach-check/) · [幼兒園安全查詢指南](https://kidsmeow.com.tw/education-safety/) |
+| 地址喵 | 首頁查詢導覽 | 首頁補充站內工具可查行政區前 3 碼，並加入中華郵政 3+3 郵遞區號查詢入口。寄件者需要完整 6 碼時可按收件地址到官方頁核對。 | [地址喵首頁](https://addressmeow.com.tw/) · [中華郵政郵遞區號查詢](https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=208) |
+| 公司喵 | 首頁查詢導覽 | 首頁補充如何用 8 碼統編、完整登記名稱與地址交叉核對查詢結果，並連到經濟部登記資料查詢單一窗口。讀者可用官方資料確認公司或商號身分。 | [公司喵首頁](https://companymeow.com.tw/) · [經濟部登記資料查詢](https://serv.gcis.nat.gov.tw/CmpyAndBusiInventory/index.jsp) |
+| Care喵 | 內容修訂 | 更新長照數位學習平台指南，釐清 10 月維護公告所列時段，補上官方平台入口，以及登入、選課或積分紀錄有問題時的查核步驟。長照人員可先查最新公告與課程採認說明。 | [長照數位學習平台指南](https://caremeow.com.tw/articles/ltc-e-learning-platform-guide/) |
+| 沙龍喵 | 首頁與主題導覽 | 首頁新增附近剪髮、第一次預約美甲或美睫的情境入口。網站地圖新增 30 個主題標籤網址，讀者可依髮型、睫毛保養或美容合約等問題找到既有指南。 | [沙龍喵首頁](https://salonmeow.com.tw/) · [網站地圖](https://salonmeow.com.tw/sitemap.xml) · [美容合約與預付費用](https://salonmeow.com.tw/tag/salon-contracts-and-prepayment/) · [美睫清潔與保養](https://salonmeow.com.tw/tag/lash-cleaning-and-aftercare/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 13 日。讀者查食品、業者與食安事件時，可核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+
 ## 2026-12-12
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -21,6 +34,7 @@
 | 里長喵 | 村里頁與跨站導覽 | 部分村里頁新增「本里生活資源」區塊，依村里列出診所、長照、幼兒、停車或回收等在地資源。讀者可從村里頁查看資源類型與距離，並直接前往各站的詳細頁。 | [宜蘭礁溪龍潭村](https://villagemeow.com.tw/village/10002050016-village/) · [新竹竹北北崙里](https://villagemeow.com.tw/village/10004010024-village/) · [苗栗市建功里](https://villagemeow.com.tw/village/10005010002-village/) · [臺南中西大涼里](https://villagemeow.com.tw/village/67000370031-village/) |
 | 沙龍喵 | 首頁與預約導覽 | 首頁將找店家、最新美業知識及預約指南集中在前段。讀者可先依地區與服務找店家，也可提早查第一次做光療、接睫毛或簽美容契約前要核對的事項。 | [沙龍喵首頁](https://salonmeow.com.tw/) · [美業知識庫](https://salonmeow.com.tw/articles/) · [美容定型化契約指南](https://salonmeow.com.tw/articles/beauty-std-contract-must-include-and-scope/) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 12 日，讀者可在查食品、業者及食安事件時核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+| XMY（xmy.tw） | 電子報 | 公開電子報整理診所喵的週日看診查詢與里長喵的民生報修分流工具。讀者可從同一期找到假日看診入口，或按問題與縣市查報修窗口。 | [電子報原文](https://xmy1983.substack.com/p/f7d) · [週日看診查詢](https://clinicmeow.com.tw/open/sunday/) · [民生報修分流](https://villagemeow.com.tw/tools/report-router/) |
 
 ## 2026-12-11
 
