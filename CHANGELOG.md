@@ -9,6 +9,32 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-14
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| 美甲喵 | 新站與首批內容 | 美甲喵公開上線，首批 2 篇文章整理如何依膚色挑色，以及指尖漸層、側邊漸層與跳色的差別。讀者可先比較款式與色片，再和美甲師確認。 | [美甲喵首頁](https://nailmeow.com.tw/) · [膚色與美甲選色](https://nailmeow.com.tw/articles/skin-tone-nail-color-guide/) · [漸層美甲指南](https://nailmeow.com.tw/articles/gradient-nail-guide/) |
+| XMY（xmy.tw） | 建商 AI 專題 | 網站地圖新增 25 篇建商導入 AI 的專題文章。抽查的正式頁面涵蓋資料分級與存放、圖說和文件版控、業務交接與稽核，讀者可用個別指南規劃試點和驗收。 | [XMY 網站地圖](https://xmy.tw/sitemap.xml) · [資料分級](https://xmy.tw/articles/builder-ai-data-classification) · [文件版控](https://xmy.tw/articles/builder-ai-document-version-control) · [風險與稽核](https://xmy.tw/articles/builder-ai-risk-register-audit) |
+| 夜市喵 | 內容發布 | 公開 2 篇指南，說明如何讀優良市集與樂活名攤的年度評鑑名單，以及如何依名稱、統編或現場字號核對攤商的食品業者登錄資訊。 | [夜市星等與年度名單](https://nightmarketmeow.com.tw/articles/excellent-market-night-market-star-rating/) · [攤商食品業者登錄查詢](https://nightmarketmeow.com.tw/articles/night-market-food-business-registration-check/) |
+| XMY（xmy.tw） | 資料工具 | 公開台灣批發、零售與餐飲業營業額對照工具。讀者可切換單月與累計期間、選擇要比較的行業，並下載 CSV 或分享對照設定。 | [行業營業額對照工具](https://xmy.tw/tools/industry-sales-comparison) |
+| XMY（xmy.tw） | 電子報與活動公告 | 公開 2 則電子報更新，整理建築師及房地產專題、公布研究社群入口，並開放 12 月 23 日的線上 SEO 實戰分享報名。讀者可從原文查閱文章與活動資訊。 | [專題與研究社群](https://xmy1983.substack.com/p/line-117) · [SEO 分享報名公告](https://xmy1983.substack.com/p/seo-4-pv-10) |
+| XMY（xmy.tw） | 網站地圖 | 網站地圖納入既有的專欄作家目錄，可循目錄查作者專長及已公開的專欄。 | [專欄作家](https://xmy.tw/experts) · [XMY 網站地圖](https://xmy.tw/sitemap.xml) |
+| 公司喵 × 台灣交通喵 | 公開搜尋與 MCP | 兩站的公開搜尋索引開始供應資料，實測 MCP 可搜尋公司及大眾運輸。讀者可依公司名稱或統編查已公開公司頁，也可找車站與城際路線並前往原站。 | [公司喵搜尋索引](https://companymeow.com.tw/data/search.json) · [台灣交通喵搜尋索引](https://twtransitmeow.com.tw/data/search.json) · [MCP 工具表](https://mcp.xmy.tw/) |
+| 公司喵 | 首頁查詢導覽 | 首頁進一步說明站內稅籍查詢屬於已收錄的資料快照，並區分本站查詢與經濟部官方入口。讀者可依需要選擇查既有公司頁或核對最新登記。 | [公司喵首頁](https://companymeow.com.tw/) |
+| 里長喵 | 里民入口與內容勘誤 | 里民入口加入生活圈提醒行事曆捷徑。鄰長工作協助費指南補上臺北市年度預算通過日期及個別撥付的核對窗口。 | [里民入口](https://villagemeow.com.tw/for-residents/) · [鄰長工作協助費查詢指南](https://villagemeow.com.tw/articles/neighborhood-chief-salary/) |
+| 電費喵 | 內容導覽 | 電費帳單查詢指南增加台電 App 查繳和租屋電價兩個入口。讀者可按實際要繳帳單或核對房東計價的情境選下一步。 | [電費帳單查詢指南](https://powermeow.com.tw/articles/bill-inquiry-channels/) |
+| 殯葬喵 | 網址與園區導覽 | 10 個歷史重複設施網址改為轉至各自正式頁面。員山福園的火化場和殯儀館頁也新增互連及縣府業務入口，親友可辨認應前往哪個設施。 | [歷史網址轉址範例](https://funeralmeow.com.tw/place/f1e1a3b558b/) · [員山福園火化場](https://funeralmeow.com.tw/place/fb85a4880e1/) · [員山福園殯儀館](https://funeralmeow.com.tw/place/fe3b0526bd1/) |
+| Care喵 | 內容與導航修復 | 長照 1966 申請指南補上官方線上申請入口，長照積分指南修復 5 個主題導覽連結。讀者可從原文章前往申辦或繼續找課程與認證資訊。 | [長照申請指南](https://caremeow.com.tw/articles/ltc-1966-how-to-apply/) · [長照積分查詢](https://caremeow.com.tw/articles/ltc-credits-query-guide/) |
+| 稅務喵 | 內容與官方入口 | 稅籍公示查詢指南分開列出稅籍登記和是否使用統一發票的兩個財政部入口，讀者可依查核目的選擇對應的官方系統。 | [稅籍公示與發票查詢](https://taxmeow.com.tw/articles/etax-publicity-invoice-business-lookup/) |
+| 台股喵 | 內容與官方入口 | 更新 2 篇公開資訊觀測站指南，補上新版入口及重大訊息、財報和月營收所在選單。讀者可從公司代號回到原始公告。 | [新版 MOPS 查詢](https://twstockmeow.com.tw/guide/mops-material-information-lookup/) · [MOPS 入門](https://twstockmeow.com.tw/guide/tw-mops-public-observation/) |
+| 坐墊喵 | 搜尋與正式網址 | 修正分類頁、工具總覽和 8 個工具的 canonical，讓搜尋系統可辨識各頁的正式網址。讀者可沿用目前的工具連結。 | [分類總覽](https://cushionmeow.com.tw/categories/) · [工具總覽](https://cushionmeow.com.tw/tools/) |
+| 喵宇宙共同平台 | 網站地圖網址格式 | 徵信喵、台股喵、按摩喵、中國股市喵、日股喵、美股喵、坐月子喵及步道喵的根網站地圖，合計 976 筆含非 ASCII 字元的網址改以 UTF-8 百分比編碼表示。抽查與上一版的目的頁一致。 | [徵信喵站圖](https://detectivemeow.com.tw/sitemap.xml) · [台股喵站圖](https://twstockmeow.com.tw/sitemap.xml) · [坐月子喵站圖](https://yuezimeow.com.tw/sitemap.xml) · [步道喵站圖](https://trailmeow.com.tw/sitemap.xml) |
+| 喵宇宙共同平台 | 公開資源索引 | 慾望喵、里長喵、禪繞畫喵、羽球喵及加油喵可讀取純文字資源索引。讀者和工具可由各站的索引找到主要指南、查詢入口或資料來源。 | [慾望喵資源索引](https://lustmeow.com.tw/llms.txt) · [里長喵資源索引](https://villagemeow.com.tw/llms.txt) · [禪繞畫喵資源索引](https://zentanglemeow.com.tw/llms.txt) · [羽球喵資源索引](https://badmintonmeow.com.tw/llms.txt) · [加油喵資源索引](https://petrolmeow.com.tw/llms.txt) |
+| 加油喵 | 設施辨識與內容修復 | 中山路站與中華路站的 4 個同名站頁補標行政區，方便讀者分辨不同縣市的站點。液化天然氣指南恢復重點段落的粗體。 | [桃園中山路站](https://petrolmeow.com.tw/stations/taoyuan/D234D/) · [花蓮中華路站](https://petrolmeow.com.tw/stations/hualien/D6141/) · [苗栗中華路站](https://petrolmeow.com.tw/stations/miaoli/D426H/) · [液化天然氣指南](https://petrolmeow.com.tw/articles/lng-liquefied-natural-gas-explained/) |
+| 當兵喵 | 教召總覽更新 | 教召總覽補上 2027 年度官方公告與個人查詢入口，讀者可先確認查詢年度，再依後備軍人網路服務臺的步驟查閱。 | [教召查詢總覽](https://militarymeow.com.tw/articles/jiaozhao-chaxun/) |
+| 匹克球喵 | 活動目錄 | 12 月 12 至 13 日舉行的全國共融盃標示為已結束，移出近期活動目錄與網站地圖。原活動頁仍可閱讀，讀者可回活動目錄找接下來的賽事。 | [活動目錄](https://pickleballmeow.com.tw/events) · [全國共融盃活動頁](https://pickleballmeow.com.tw/events/national-inclusive-pickleball-cup-2026) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 14 日，讀者可在查食品、業者與食安事件時核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+
 ## 2026-12-13
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -21,6 +47,15 @@
 | Care喵 | 內容修訂 | 更新長照數位學習平台指南，釐清 10 月維護公告所列時段，補上官方平台入口，以及登入、選課或積分紀錄有問題時的查核步驟。長照人員可先查最新公告與課程採認說明。 | [長照數位學習平台指南](https://caremeow.com.tw/articles/ltc-e-learning-platform-guide/) |
 | 沙龍喵 | 首頁與主題導覽 | 首頁新增附近剪髮、第一次預約美甲或美睫的情境入口。網站地圖新增 30 個主題標籤網址，讀者可依髮型、睫毛保養或美容合約等問題找到既有指南。 | [沙龍喵首頁](https://salonmeow.com.tw/) · [網站地圖](https://salonmeow.com.tw/sitemap.xml) · [美容合約與預付費用](https://salonmeow.com.tw/tag/salon-contracts-and-prepayment/) · [美睫清潔與保養](https://salonmeow.com.tw/tag/lash-cleaning-and-aftercare/) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 13 日。讀者查食品、業者與食安事件時，可核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) · [食安事件](https://foodsafemeow.com.tw/incidents) |
+| XMY（xmy.tw） | 網址修復與內容修訂 | 重複的首頁 `/index.html` 改為轉址到正式首頁，原查詢參數可保留。網址搬遷指南補上本次轉址驗收案例，行事曆總覽也新增怎麼核對訂閱檔提醒設定的說明。 | [首頁舊網址](https://xmy.tw/index.html) · [網址搬遷指南](https://xmy.tw/articles/site-move-redirect-mapping-content-qa) · [行事曆訂閱指南](https://xmy.tw/articles/meow-calendar-subscribe-guide-2027) |
+| XMY（xmy.tw） | 建商研究修訂 | 更新台灣建商創辦與沿革研究及國泰建設個案。讀者可學會用案址與站號分辨同名建案，並區分工程完工與落成日期、單期戶數與整片街廓開發規模。 | [台灣建商創辦與沿革研究](https://xmy.tw/research/builder-founder-history-taiwan-2026) · [國泰建設個案](https://xmy.tw/articles/taiwan-builder-history-cathay) |
+| 廟宇喵 | 工具發布 | 公開國農曆雙向換算與拜拜供品清單兩個工具。讀者可換算日期、下載行事曆，或依情境勾選並列印採買清單。 | [國農曆換算](https://templemeow.com.tw/tools/lunar-converter/) · [供品採買清單](https://templemeow.com.tw/tools/worship-checklist/) |
+| 里長喵 | 工具發布 | 公開里別生活圈提醒行事曆，讀者可選村里及需要的生活提醒，自行設定清運日並匯出行事曆檔。 | [里別生活圈提醒行事曆](https://villagemeow.com.tw/tools/village-calendar/) |
+| 補助申辦喵 | 工具發布 | 上線補助資格快篩，整理租金補貼、生育育兒及失業給付等方案。讀者可比較主要條件、查官方申辦期限，並列印核對清單。 | [政府補助資格快篩](https://govmeow.com.tw/tools/subsidy-checker/) |
+| 發票喵 | 工具發布 | 公開發票含稅與未稅換算及新臺幣金額大寫工具。讀者可從單筆金額正反換算，或將結果用於核對憑證。 | [發票換算與金額大寫](https://receiptmeow.com.tw/tools/invoice-tax/) |
+| 考試喵 | 官方查詢導覽 | 考試分類總覽補上考選部、大考中心、技能檢定中心及國中教育會考的官方入口。考生可依考試類別查考期、簡章與報名。 | [考試總覽](https://exammeow.com.tw/exams/) |
+| 法律喵 | 內容修訂 | 裁判書查詢指南更新司法院官方入口、案號輸入範例及找不到裁判書時的核對方式。讀者可依法院、案號或關鍵字查詢。 | [司法院裁判書查詢指南](https://lawmeow.com.tw/articles/court-judgment-search-howto/) |
+| 當兵喵 | 內容修訂 | 教召結果指南補上 2027 年度的查詢入口與開放資訊。讀者可前往後備軍人網路服務臺查個人結果，並核對召集令上的報到資訊。 | [教召結果查詢指南](https://militarymeow.com.tw/articles/reserve-callup-query-result-meanings/) |
 
 ## 2026-12-12
 
