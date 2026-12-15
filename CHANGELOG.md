@@ -9,6 +9,19 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-15
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| 美髮喵 | 新站與首批內容 | 公開上線。文章目錄列出 138 篇，首批 10 篇文章列入網站地圖。讀者可依髮型、髮質和整理情境找指南，例如瀏海分岔、自然捲烘罩及剪壞後的整理方式。 | [美髮喵首頁](https://hairmeow.com.tw/) · [文章目錄](https://hairmeow.com.tw/articles/) · [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [瀏海分岔指南](https://hairmeow.com.tw/articles/bangs-parting/) |
+| 美睫喵 | 新站與首批內容 | 公開上線。文章目錄列出 19 篇，首批 10 篇文章列入網站地圖。讀者可在預約前比較不同眼型、捲度、長度和款式，也可用行前溝通卡整理想問美睫師的事項。 | [美睫喵首頁](https://lashmeow.com.tw/) · [文章目錄](https://lashmeow.com.tw/articles/) · [網站地圖](https://lashmeow.com.tw/sitemap.xml) · [睫毛捲度指南](https://lashmeow.com.tw/articles/lash-curl-chart/) |
+| 美甲喵 | 內容與設計師導覽 | 文章目錄擴充至 87 篇，網站地圖新增 10 篇。首頁加入日韓設計師選集及穿戴甲、足部美甲入口，讀者可按款式、甲形和使用情境找指南，也能按地區瀏覽設計師作品介紹。 | [文章目錄](https://nailmeow.com.tw/articles/) · [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [日韓美甲設計師選集](https://nailmeow.com.tw/designers/) · [甲形選擇指南](https://nailmeow.com.tw/articles/nail-shape-selection-guide/) |
+| XMY（xmy.tw） | 建商 AI 專題附錄 | 公開 11 個建商地端 AI 專題附錄網頁，涵蓋文件盤點與去敏、AI 使用規範、硬體與開源軟體配置、風險分級，以及測試驗收和採購評選。讀者可依導入階段查閱對應流程與範本。 | [專題附錄目錄](https://xmy.tw/articles/builder-on-premise-ai-governance#pdf-series) · [文件盤點與版本控管](https://xmy.tw/articles/builder-ai-pdf-01) · [測試驗收題庫](https://xmy.tw/articles/builder-ai-pdf-09) · [採購評選清單](https://xmy.tw/articles/builder-ai-pdf-10) |
+| XMY（xmy.tw） | 電子報 | 公開建商地端 AI 專題導讀，從交屋報修到採購驗收整理 24 篇實務指南。讀者可循電子報前往專題總覽，再依部門或工作情境選讀。 | [電子報原文](https://xmy1983.substack.com/p/ai-24) · [建商地端 AI 專題](https://xmy.tw/articles/builder-on-premise-ai-governance) |
+| 考試喵 | 會考日程勘誤 | 依教育部核定日程更新 2027 國中教育會考頁與首頁提示。讀者可核對 3 月 4 至 6 日報名、4 月 9 日寄發准考證，以及 6 月 4 日成績查詢，原定 5 月 15 至 16 日考期也可在同頁確認。 | [2027 國中教育會考日程](https://exammeow.com.tw/exam/cap/2027/) · [考試喵首頁](https://exammeow.com.tw/) |
+| 夜市喵 | 內容發布 | 公開夜市活動報名表指南。讀者在送出資料前可核對主辦方、必填欄位與取消方式，並辨認報名成功的通知或憑證。 | [夜市活動報名表指南](https://nightmarketmeow.com.tw/articles/platform-event-signup-privacy-consent-check/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 15 日，讀者可在查食品、業者及食安事件時核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+
 ## 2026-12-14
 
 | 站點 | 分類 | 更新 | 公開來源 |
