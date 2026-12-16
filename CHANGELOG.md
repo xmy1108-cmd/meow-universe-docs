@@ -9,6 +9,36 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-16
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 內容發布 | 公開 7 篇數位實務指南，涵蓋把 AI 需求寫成可驗收規格、實體資料去重、手機聯絡人權限、GA4 流量歸因、商務工具中斷對帳、論壇結構化資料與巡檢影片模型複驗。讀者可按情境核對權限、資料品質、流量來源與驗收條件。 | [AI 需求規格](https://xmy.tw/articles/ask-ai-questions-first-spec-framework) · [實體資料去重](https://xmy.tw/articles/build-private-knowledge-graph-entity-deduplication-guide) · [GA4 流量歸因](https://xmy.tw/articles/ga4-ai-assistant-clicks-direct-attribution-check) · [巡檢影片模型複驗](https://xmy.tw/articles/store-inspection-video-model-change-test) |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 國際媒體頁補登 11 則於 12 月 14 至 15 日刊出的專家問答，涵蓋保險客戶資料、電商營運、數據定義及跨區語言。讀者可從媒體頁開啟出版方原文和個別答覆。 | [國際媒體](https://xmy.tw/international-media) · [保險客戶資料](https://insurancenews.io/qa/how-insurance-teams-keep-customer-records-accurate-across-service-channels/#answer3) · [電商營運](https://trendsetting.io/qa/preparing-ecommerce-operations-for-growth/#answer15) · [跨區語言](https://linguisticsnews.com/qa/adapt-content-for-regional-language-varieties/#answer14) |
+| XMY（xmy.tw） | 電子報 | 公開一期專題選讀，連到建商導入 AI、寺廟登記與廟會活動，以及廠房活化和老宅適居等公開文章。讀者可由原文進入各專題。 | [電子報原文](https://xmy1983.substack.com/p/ai-785) |
+| 公園喵 | 內容與主題導覽 | 公開鶯歌鳳鳴公園指南，整理消防遊戲場、寵物園區和交通。站圖新增「無障礙與長輩」標籤頁，讀者可從此找輪椅、推車及長輩友善設施相關文章。 | [鳳鳴公園指南](https://parkmeow.com.tw/articles/yingge-fengming-park-pet-area-fire-playground/) · [無障礙與長輩](https://parkmeow.com.tw/tag/accessibility-elderly/) |
+| 充電喵 | 內容發布與修訂 | 公開 2 篇指南，說明查站時如何避免點錯，以及掃描充電樁 QR Code 遇到憑證警告時如何核對付款入口。特斯拉超充既有指南也更新站點電價查詢步驟，方便出發前核對。 | [充電地圖核對](https://chargingmeow.com.tw/articles/charging-map-ads-wrong-station-check/) · [充電樁付款入口核對](https://chargingmeow.com.tw/articles/ev-charger-qr-code-certificate-warning/) · [特斯拉超充電價](https://chargingmeow.com.tw/articles/tesla-supercharger-congestion-fee-guide/) |
+| 健康喵 | 內容發布 | 公開 2 篇日常練習指南。讀者可用低門檻小實驗記錄嘗試結果，也可透過日記把發生的事、自己的判斷和下一步分開。 | [小實驗紀錄](https://healthmeow.com.tw/articles/fail-100-times-low-barrier-experiment-design/) · [日記練習](https://healthmeow.com.tw/articles/stoic-journal-writing-as-self-examination/) |
+| 物流喵 | 內容發布 | 公開 2 篇指南，說明台灣 Costco 電子報退訂及配送進度查詢，以及賣貨便、好賣+、綠界超商取貨的運費和代收差異。 | [Costco 配送與退訂](https://shipmeow.com.tw/guide/costco-online-personalization-privacy-opt-out/) · [超商取貨比較](https://shipmeow.com.tw/guide/cvs-pickup-myship-famiport-ecpay-fee-comparison/) |
+| 勞工喵 | 內容發布 | 公開 2 篇職場 AI 指南，說明如何在下班交接前設定 AI 代理的停止條件，以及把複核、返工和加班算進導入後的工時比較。 | [AI 代理停止條件](https://labormeow.com.tw/articles/ai-agent-24-hour-work-stop-loss-controls/) · [AI 導入工時比較](https://labormeow.com.tw/articles/enterprise-ai-transformation-consultant-vs-native/) |
+| 大學喵 | 內容與招生導覽 | 公開 6 篇指南，涵蓋特殊選才改報到、學生參加創業活動與會議、政府 AI 資源、專題模型可移轉性與開發工具安全更新。網站地圖也新增考試入學分發標籤，方便考生找相關說明。 | [特殊選才改報到](https://universitymeow.com.tw/articles/special-admission-multiple-offers-choose-one-enrollment/) · [政府 AI 資源](https://universitymeow.com.tw/articles/taide-taiwan-ai-rap-government-ai-resources-guide/) · [考試入學分發](https://universitymeow.com.tw/tag/admission-placement/) · [網站地圖](https://universitymeow.com.tw/sitemap.xml) |
+| 里長喵 | 內容與編輯資訊 | 公開國道 1 號造橋交流道施工改道路線指南，讀者可查受影響方向、車型及替代路線。編輯分工與編輯部頁面也已公開，列出署名與來源查核方式。 | [造橋交流道改道指南](https://villagemeow.com.tw/for-residents/articles/national-freeway-1-zaoqiao-interchange-road-closure-detour-guide/) · [編輯分工](https://villagemeow.com.tw/authors/) |
+| 天氣防災喵 | 內容修訂與主題導覽 | 網站地圖加入「降雨與豪雨」標籤頁，讀者可集中查閱 5 篇降雨指南，涵蓋梅雨、午後雷陣雨、雷達回波以及大雨與豪雨的分級。新北中和區天氣頁也更新出門前查雨的說明，讀者可按外出時段看預報，再依天氣現象及警特報判斷雨勢。 | [降雨與豪雨標籤](https://weathermeow.com.tw/tag/rainfall/) · [新北中和區天氣](https://weathermeow.com.tw/weather/new-taipei/zhonghe/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 16 日。讀者查食品、業者與食安事件時可核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| 溫泉喵 | 內容發布 | 公開 2 篇溫泉交通指南。旅客可在出發前查銀山溫泉的雪況、接駁和無雪備案，或規劃四重溪溫泉季的 2027 年接駁與市集行程。 | [銀山溫泉雪況與接駁](https://hotspringmeow.com.tw/articles/ginzan-onsen-no-snow-december-backup-plan/) · [四重溪接駁與市集](https://hotspringmeow.com.tw/articles/sichongxi-hot-spring-season-transport-market-guide/) |
+| 沙龍喵 | 內容發布 | 公開沙龍短影音指南，以兩支染髮短片說明如何比較預約成效。店家可據此評估 TikTok Next 2027 預測中的趨勢是否適合自家客群。 | [染髮短影音與預約成效](https://salonmeow.com.tw/articles/tiktok-next-2027-trend-forecast-brand-check/) |
+| 枕頭喵 | 內容修訂與導覽 | 更新台灣常見枕頭尺寸指南，並將收錄 5 篇文章的枕套與布料主題頁納入網站地圖。讀者可先量枕芯再選枕套，並查閱不同布料的指南。 | [枕頭尺寸指南](https://pillowmeow.com.tw/guides/taiwan-pillow-size-guide/) · [枕套與布料](https://pillowmeow.com.tw/tag/pillowcase-fabric/) · [網站地圖](https://pillowmeow.com.tw/sitemap.xml) |
+| 運動喵 | 內容發布 | 公開 5 篇指南，涵蓋五人制棒球規則、新北富邦 U18 棒球賽入場和轉播、NBA 贊助衡量、全民運動場館計畫及揮汗有禮 50 元券。讀者可查比賽規則與觀賽方式、在地設施進度及用券期限。 | [五人制棒球規則](https://sportmeow.com.tw/articles/baseball5-rules-hand-hit-five-innings/) · [新北富邦 U18 觀賽指南](https://sportmeow.com.tw/articles/new-taipei-fubon-u18-baseball-free-entry-broadcast-guide/) · [運動場館進度](https://sportmeow.com.tw/articles/sports-facilities-plan-2029-local-opening-check/) · [50 元券使用指南](https://sportmeow.com.tw/articles/sweat-for-gifts-50-dollar-coupon-deadline-guide/) |
+| 公司喵 | 內容發布 | 公開 4 篇指南，涵蓋公開資訊觀測站法說會行程、AI 伺服器與太空算力供應鏈、先做 HTML 原型再接 API，以及後量子密碼遷移盤點。讀者可循指南查核公司公告、產品進度及供應商準備。 | [法說會行程查核](https://companymeow.com.tw/articles/investor-conference-schedule-mops-official-check/) · [算力供應鏈](https://companymeow.com.tw/articles/ai-server-asic-gpu-space-computing-terms/) · [HTML 原型](https://companymeow.com.tw/articles/html-prototype-before-api-ai-product/) · [後量子密碼盤點](https://companymeow.com.tw/articles/post-quantum-cryptography-pqc-migration-inventory/) |
+| 考試喵 | 內容發布 | 公開 3 篇指南。讀者可測試瀏覽器口試錄影是否上傳、辨識假冒學測試務招募，並把考前猜題寫成能在考後核對的紀錄。 | [口試錄影測試](https://exammeow.com.tw/articles/browser-lecture-recorder-local-processing-verify/) · [學測試務招募查核](https://exammeow.com.tw/articles/fake-gsat-staff-recruitment-scam-ceec-warning/) · [考前預測評分](https://exammeow.com.tw/articles/mock-exam-prediction-scorecard/) |
+| 補助申辦喵 | 內容發布 | 公開全民安全包預購指南，整理 12 月 18 日起的三個通路，方便讀者查核價格、開賣時間及購買方式。 | [全民安全包預購指南](https://govmeow.com.tw/articles/taiwan-public-safety-bag-preorder-channels-price-guide/) |
+| 幼兒喵 | 內容發布 | 公開親子選玩具指南，讓照顧者在孩子看完電影想買周邊時，先了解孩子想重現的玩法，再一起選擇。 | [看完電影後的玩具選擇](https://kidsmeow.com.tw/articles/choosing-toys-after-a-movie/) |
+| 美髮喵 | 搜尋與導覽 | 網站地圖由 18 增至 31 個網址，納入 10 篇實作文章、燙染與護髮專區及 3 個主題頁。讀者可按瀏海或髮質找到相關指南，也可從專區查燙染及護理知識。 | [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [瀏海主題](https://hairmeow.com.tw/tag/bangs/) · [燙染與護髮](https://hairmeow.com.tw/science/) · [栗子頭指南](https://hairmeow.com.tw/articles/chestnut-cut/) |
+| 美睫喵 | 搜尋與導覽 | 網站地圖由 19 增至 31 個網址，納入 9 篇指南、施作方式比較頁及 3 個主題頁。讀者可從入門專區查術語，或比較毛簇、款式和施作方式。首頁新增設計師入口，讀者可分別瀏覽台灣、日本和韓國專區。 | [網站地圖](https://lashmeow.com.tw/sitemap.xml) · [施作方式比較](https://lashmeow.com.tw/compare/) · [入門知識](https://lashmeow.com.tw/tag/basics/) · [山茶花睫毛指南](https://lashmeow.com.tw/articles/camellia-lash-style/) · [美睫設計師專區](https://lashmeow.com.tw/designers/) |
+| 美甲喵 | 搜尋與導覽 | 網站地圖由 17 增至 27 個網址，納入日韓設計師選集的 10 篇介紹。讀者可找到各設計師的作品解析，例如白銀亮片、糖漿底和短甲上的糖果色搭配。首頁也新增台灣設計師排行入口，方便訪客瀏覽在地創作者的公開作品。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [韓國設計師作品介紹](https://nailmeow.com.tw/designers/ansan-j/) · [日本設計師作品介紹](https://nailmeow.com.tw/designers/britney-tokyo/) · [台灣美甲設計師](https://nailmeow.com.tw/designers/taiwan/) |
+| 廟宇喵 | 交通資訊修訂 | 桃園景福宮頁補充桃園捷運綠線施工期間的公車改站提醒。前往參拜或走訪的讀者可查永和市場站暫移資訊、受影響方向和期間。 | [桃園景福宮](https://templemeow.com.tw/place/m917b6a1fd1/) |
+| 里長喵 | 地方資料補充 | 補充高雄小港區及臺中西區土庫里的資料查核指引。讀者可按服務里別核對小港區里幹事分機，也可在土庫里頁分別查當選公告與現行里辦聯絡資訊。 | [高雄小港區](https://villagemeow.com.tw/district/64000110-district/) · [臺中西區土庫里](https://villagemeow.com.tw/village/66000040018-village/) |
+
 ## 2026-12-15
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -21,6 +51,7 @@
 | 考試喵 | 會考日程勘誤 | 依教育部核定日程更新 2027 國中教育會考頁與首頁提示。讀者可核對 3 月 4 至 6 日報名、4 月 9 日寄發准考證，以及 6 月 4 日成績查詢，原定 5 月 15 至 16 日考期也可在同頁確認。 | [2027 國中教育會考日程](https://exammeow.com.tw/exam/cap/2027/) · [考試喵首頁](https://exammeow.com.tw/) |
 | 夜市喵 | 內容發布 | 公開夜市活動報名表指南。讀者在送出資料前可核對主辦方、必填欄位與取消方式，並辨認報名成功的通知或憑證。 | [夜市活動報名表指南](https://nightmarketmeow.com.tw/articles/platform-event-signup-privacy-consent-check/) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 15 日，讀者可在查食品、業者及食安事件時核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| 停車喵 | 內容修訂 | 更新台中機場信用卡停車及 LaLaport 停車 2 篇指南。讀者可查指定合作場與刷卡條件，也能比較台中、南港兩館的消費折抵及假日或展期計費方式。 | [台中機場信用卡停車](https://parkingmeow.com.tw/articles/taichung-airport-credit-card-parking/) · [台中與南港 LaLaport 停車](https://parkingmeow.com.tw/articles/lalaport-parking/) |
 
 ## 2026-12-14
 
