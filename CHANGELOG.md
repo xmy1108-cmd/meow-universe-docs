@@ -9,6 +9,24 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-17
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 電子報 | 發布一期專題選讀，聚焦建商如何挑選第一項 AI 試點，並收錄 FIRE 退休規劃、不同人生階段的理財選擇、廠房取得與都更委託方式。讀者可從電子報開啟各篇原文。 | [電子報原文](https://xmy1983.substack.com/p/fire) · [建商 AI 試點指南](https://xmy.tw/articles/builder-ai-rollout-decision) |
+| XMY（xmy.tw） | 公開站點名錄 | 公開營運名錄移除 7 個站點入口，分別是地址喵、公司喵、政府喵、廟宇喵、私密喵、高蛋白喵及等等喵。讀者目前從名錄瀏覽時將看不到這些入口。 | [喵宇宙公開營運名錄](https://xmy.tw/meow-universe) |
+| 喵宇宙共同平台 | 公開搜尋與 MCP | 公開 MCP 從 0.10.0 更新至 0.14.0，涵蓋 64 站、72 個唯讀工具，新增大學、兵役、物流、日本交通、科技執法、科學園區、菜單等搜尋。AI 助理可查相關指南並帶讀者回到原站，已實測可查楠梓園區與餐飲品牌官方資訊。 | [MCP 工具表](https://mcp.xmy.tw/) · [公開版本與站點資訊](https://mcp.xmy.tw/.well-known/mcp.json) · [科學園區喵公開索引](https://scienceparkmeow.com.tw/data/search.json) · [菜單喵公開索引](https://menumeow.com.tw/data/search.json) |
+| 科技執法喵 | 頁面與頁尾修復 | 關於本站與隱私權政策頁已可從首頁頁尾開啟。讀者可查網站用途、資料來源與限制，也能查閱地點查詢、流量分析及廣告 Cookie 的處理方式。首頁也加入常見問答，方便查科技執法、區間測速與罰單處理的基本說明。 | [首頁](https://speedingmeow.com.tw/) · [關於本站](https://speedingmeow.com.tw/about/) · [隱私權政策](https://speedingmeow.com.tw/privacy/) |
+| 科學園區喵 | 首頁顯示修復 | 恢復首頁主視覺圖片。讀者可正常看到首頁導覽區的插圖。 | [科學園區喵首頁](https://scienceparkmeow.com.tw/) |
+| 物流喵 | 內容發布 | 發布 Azure 儲存服務中斷指南。出貨團隊可用文中的方法核對訂單是否已處理，規劃備援與復原後重送順序，降低重複寄件風險。 | [雲端儲存中斷與出貨備援](https://shipmeow.com.tw/guide/azure-storage-outage-cloud-backup-disaster-recovery-review/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 17 日。讀者查食品、業者及食安事件時可核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| 公園喵 | 搜尋與網址 | 「無障礙與長輩」標籤頁退出網站地圖並設為不索引，原網址仍可開啟。需要查輪椅、推車或長輩友善設施的讀者仍可直接使用標籤頁。 | [無障礙與長輩](https://parkmeow.com.tw/tag/accessibility-elderly/) · [網站地圖](https://parkmeow.com.tw/sitemap.xml) |
+| 大學喵 | 搜尋與網址 | 「考試入學分發」標籤頁退出網站地圖、首頁主題入口並設為不索引。考生仍可由原網址集中瀏覽分發相關指南。 | [考試入學分發](https://universitymeow.com.tw/tag/admission-placement/) · [網站地圖](https://universitymeow.com.tw/sitemap.xml) |
+| 德國喵 | 首頁導覽 | 首頁增設實用入口，將德國政策更新、常用服務比較與簽證、留學、工作和生活更新集中在一起。讀者可從首頁依需求進入對應頁面。 | [德國喵首頁](https://germanymeow.com.tw/) · [政策更新中心](https://germanymeow.com.tw/updates/) · [常用服務比較](https://germanymeow.com.tw/services/) · [追蹤更新](https://germanymeow.com.tw/line/) |
+| 美髮喵 | 搜尋與導覽 | 網站地圖由 31 增至 44 個網址，納入 10 篇髮型與整理指南、髮質與日常專區，以及燙髮和居家維持 2 個標籤頁。讀者可按髮型、髮質或整理需求找到指南。 | [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [髮質與日常](https://hairmeow.com.tw/hair-types/) · [雲朵燙指南](https://hairmeow.com.tw/articles/cloud-wave-perm/) |
+| 美睫喵 | 搜尋與導覽 | 網站地圖由 31 增至 41 個網址，納入 10 篇台灣及日本設計師與工作室介紹。讀者可依地區查看公開作品與風格，作為預約前的參考。 | [網站地圖](https://lashmeow.com.tw/sitemap.xml) · [日本設計師介紹](https://lashmeow.com.tw/designers/mai-shinma/) · [台灣工作室介紹](https://lashmeow.com.tw/designers/taiwan/leann-eyelash/) |
+| 美甲喵 | 搜尋與導覽 | 網站地圖由 27 增至 37 個網址，再納入 10 篇日韓美甲作品介紹。讀者可查不同設計師的風格，以及貓眼光帶、手繪磁磚等款式搭配。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [貓眼美甲搭配](https://nailmeow.com.tw/designers/akina-ikeda/) · [手繪磁磚美甲](https://nailmeow.com.tw/designers/manami-shikada/) |
+
 ## 2026-12-16
 
 | 站點 | 分類 | 更新 | 公開來源 |
