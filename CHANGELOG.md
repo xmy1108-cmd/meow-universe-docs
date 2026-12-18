@@ -9,6 +9,25 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-18
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 國際媒體與專家問答 | 國際媒體頁補登 6 則於 12 月 16 至 17 日刊出的專家問答，涵蓋中小企業網站成本、Google 更新後的流量變化、軟體發版、團隊知識分享及零售顧客回饋。讀者可從媒體頁開啟出版方原文與個別答覆。 | [國際媒體頁](https://xmy.tw/international-media) · [網站成本問答](https://toolsgavel.com/research/website-cost-2026/#ming-yuan-xie) · [團隊知識分享](https://economistzone.com/qa/building-team-knowledge-sharing/#answer15) |
+| 理由堡 | Podcast 專區改版 | Podcast 專區把 204 集集中在同一頁，按 2024 至 2026 年分組，提供年份跳轉、摘要、主題標籤與收聽入口。單集頁可連到相鄰集數，原分頁網址會導向新版專區。 | [Podcast 專區](https://reasonburger.com/podcast-%E5%B0%88%E5%8D%80/) · [EP353](https://reasonburger.com/podcast/ep353/) |
+| 加油喵 | 內容發布 | 發布 2 篇指南，整理中油 PAY 行動商城年末活動的期限、適用範圍與點數條件，以及荷莫茲海峽油運量、庫存和加油站牌價的讀法。讀者可分別查活動是否適用，或核對油價新聞使用的數字。 | [中油 PAY 年末活動](https://petrolmeow.com.tw/articles/cpc-pay-year-end-points-2026/) · [荷莫茲海峽油運量](https://petrolmeow.com.tw/articles/strait-of-hormuz-oil-numbers-check/) |
+| 停車喵 | 內容發布與修訂 | 發布高雄凹子底立體停車場指南，整理位置、汽機車席位與轉乘方式。也更新停車「當日上限」與「24 小時上限」的比較，讀者可用跨午夜的例子核對費率怎麼算。 | [凹子底立體停車場](https://parkingmeow.com.tw/articles/kaohsiung-aozidi-parking-open/) · [停車計費上限](https://parkingmeow.com.tw/articles/daily-cap-vs-24h-cap/) |
+| XMY（xmy.tw） | 投稿導覽 | 專欄作家頁新增喵宇宙徵稿中心入口。想投稿的讀者可從作家頁直接前往徵稿中心。 | [XMY 專欄作家](https://xmy.tw/columns) · [喵宇宙徵稿中心](https://account.xmy.tw/contribute/) |
+| 喵宇宙共同平台 | 專欄與投稿導覽 | 核對到 26 個站點首頁新增「專欄作家」入口，包括電費喵、日本交通喵、當兵喵和科學園區喵。讀者可從首頁進入專欄，已加入徵稿按鈕的專欄頁也可直接前往徵稿中心。 | [電費喵](https://powermeow.com.tw/) · [日本交通喵專欄](https://jptransitmeow.com.tw/columns/) · [當兵喵專欄](https://militarymeow.com.tw/columns/) · [科學園區喵專欄](https://scienceparkmeow.com.tw/columns/) |
+| 喵宇宙共同平台 | MCP 搜尋修復 | 水晶喵搜尋恢復顯示正確的首頁標題，鍋具喵搜尋移除錯誤頁網址。兩站的公開索引與 MCP 查詢均已複查，讀者可以從搜尋結果前往正常頁面。 | [MCP 工具表](https://mcp.xmy.tw/) · [水晶喵公開索引](https://crystalmeow.com.tw/data/search.json) · [鍋具喵公開索引](https://cookwaremeow.com.tw/data/search.json) |
+| 日本交通喵 | 交通指南 | 網站地圖新增 2 篇可閱讀的交通指南。讀者可查青森到東京夜行巴士的票價、跨日日期與下車站，也能核對 2027 年初台北往返福岡的星宇航班。 | [青森到東京夜行巴士](https://jptransitmeow.com.tw/articles/aomori-tokyo-night-bus-fare-stop-check/) · [台北到福岡航班查詢](https://jptransitmeow.com.tw/articles/taipei-fukuoka-starlux-flight-check/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 18 日。讀者查食品、業者和食安事件時可核對資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| 美髮喵 | 搜尋與導覽 | 網站地圖由 44 增至 57 個網址，納入 10 篇髮型與整理指南，以及比較、染髮和設計師溝通 3 個主題頁。讀者可查瀏海、打結整理、造型品與染燙選擇。 | [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [空氣瀏海整理](https://hairmeow.com.tw/articles/airy-bangs-styling/) · [設計師溝通](https://hairmeow.com.tw/tag/salon-communication/) |
+| 美睫喵 | 搜尋與導覽 | 網站地圖由 41 增至 51 個網址，納入 10 篇台灣、日本與韓國的設計師和工作室介紹。讀者可按地區瀏覽作品與款式，作為預約前的參考。 | [網站地圖](https://lashmeow.com.tw/sitemap.xml) · [日本設計師介紹](https://lashmeow.com.tw/designers/airi/) · [韓國工作室介紹](https://lashmeow.com.tw/designers/923-eyelash/) |
+| 美甲喵 | 搜尋與導覽 | 網站地圖由 37 增至 47 個網址，納入 10 篇台灣設計師及工作室介紹。讀者可瀏覽各地公開作品，認識手部凝膠、款式與工作室特色。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [ABBY NAIL](https://nailmeow.com.tw/designers/tw-abby-nail/) · [新竹工作室介紹](https://nailmeow.com.tw/designers/tw-claudia-hsinchu/) |
+| 殯葬喵 | 網站地圖 | 工具子站圖從網站地圖索引移除，原子站圖網址回傳 404。殯葬工具總覽及身後辦理期限工具仍可透過原頁面開啟。 | [網站地圖索引](https://funeralmeow.com.tw/sitemap.xml) · [殯葬工具](https://funeralmeow.com.tw/tools/) · [身後辦理期限](https://funeralmeow.com.tw/tools/after-death-deadlines/) |
+| 停車喵 | 搜尋與導覽 | 網站地圖新增「停車」主題頁並移除「文章」標籤頁網址。讀者可由「停車」頁瀏覽相關內容，原「文章」網址也仍可開啟。 | [停車主題](https://parkingmeow.com.tw/tag/parking/) · [網站地圖](https://parkingmeow.com.tw/sitemap.xml) |
+
 ## 2026-12-17
 
 | 站點 | 分類 | 更新 | 公開來源 |
