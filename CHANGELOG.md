@@ -9,6 +9,26 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-21
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 房地產研究與指南 | 公開 12 篇房地產研究與指南，涵蓋建商與代表建案、北屯與左營等購屋個案，以及地政士資格和輻射屋查核。讀者可用這些資料比對建案、選區及看屋前應查的文件。 | [德旺建設](https://xmy.tw/articles/dewang-construction-projects) · [北屯首購](https://xmy.tw/articles/taichung-beitun-first-time-buyer-metro-puzi) · [地政士資格](https://xmy.tw/articles/land-scrivener-license-check) · [輻射屋查核](https://xmy.tw/articles/radiation-contaminated-housing-check) |
+| XMY（xmy.tw） | 主題導覽 | 新增喵宇宙主題索引與 20 個主題頁，涵蓋購屋、商用不動產、都市更新、企業 AI 及內容行銷等。讀者可沿主題集中瀏覽相關內容。 | [主題索引](https://xmy.tw/meow/tags) · [購屋主題](https://xmy.tw/meow/tags/home-buying) · [企業 AI 導入](https://xmy.tw/meow/tags/enterprise-ai-adoption) |
+| XMY（xmy.tw） | 電子報 | 發布一期選讀，提供 SEO 講座資訊、台灣 30 家建商的品牌與發展史，以及商用不動產和個人理財相關文章。讀者可從電子報進入各篇原文。 | [電子報原文](https://xmy1983.substack.com/p/300-seo) · [建商研究](https://xmy.tw/real-estate#builders) |
+| 專家喵、喵宇宙共同平台 | 專家徵答與投稿 | XMY 的專家喵頁整合公開徵答、專長配對、案例訪談與專家名錄，投稿中心顯示專家資格申請入口。讀者可以先找合適題目，有意投稿者可查資格與審稿流程。 | [專家喵](https://xmy.tw/experts) · [投稿說明](https://xmy.tw/contribute) · [徵稿中心](https://account.xmy.tw/contribute/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 21 日，讀者可核對食品、業者及食安事件的資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| 喵宇宙共同平台 | 專欄導覽 | 公開比對確認 13 個站點新增可從首頁進入的「專欄作家」入口，包含公園喵、科技執法喵、夜市喵及運動喵。這批專欄頁也提供徵稿中心連結，方便讀者瀏覽或投稿。 | [公園喵專欄](https://parkmeow.com.tw/columns/) · [科技執法喵專欄](https://speedingmeow.com.tw/columns/) · [夜市喵專欄](https://nightmarketmeow.com.tw/columns/) · [運動喵專欄](https://sportmeow.com.tw/columns/) |
+| 生日喵 | 首頁顯示修復 | 修復首頁載入空白。讀者可重新從首頁進入生日花、誕生色與日期計算工具。 | [生日喵首頁](https://birthdaymeow.com.tw/) |
+| 夜市喵 | 文章與網址修復 | 優良市集星等與食品業者登錄查核 2 篇文章恢復可讀，頁內目錄可跳到對應段落。另有 3 個舊標籤網址導向標籤總覽，原書籤可繼續使用。 | [優良市集星等](https://nightmarketmeow.com.tw/articles/excellent-market-night-market-star-rating/) · [食品業者登錄](https://nightmarketmeow.com.tw/articles/night-market-food-business-registration-check/) · [標籤總覽](https://nightmarketmeow.com.tw/tags/) |
+| 夜市喵 | 活動指南 | 公開聖誕與跨年市集指南。讀者可按出遊日期確認新北、台北與桃園的活動地點和展期。 | [聖誕與跨年市集](https://nightmarketmeow.com.tw/articles/taiwan-christmas-new-year-markets-december/) |
+| 當兵喵 | 公開內容版本變動 | 116 年度兵役期限、入營時程工具及體位標準頁目前顯示較早的資料版本，頁面上的 12 月查核資訊已消失。讀者現時在這些頁面會看到 9 月的查核資訊。 | [116 年度兵役期限](https://militarymeow.com.tw/year/2027/) · [入營時程工具](https://militarymeow.com.tw/tools/enlist-schedule/) · [體位標準](https://militarymeow.com.tw/standards/) |
+| 台灣交通喵 | 交通指南 | 公開 4 篇指南，涵蓋國道 2 號大竹路肩時段、國道內側車道使用、國內線敬老票證件，以及臺東連假交通管制。讀者可按行程查車道、票務與管制資訊。 | [國道 2 號路肩](https://twtransitmeow.com.tw/articles/national-freeway-2-dazhu-shoulder-opening-hours/) · [國內線敬老票](https://twtransitmeow.com.tw/articles/senior-domestic-flight-half-fare-id-documents/) · [臺東連假交通](https://twtransitmeow.com.tw/articles/taitung-constitution-new-year-traffic-2026/) |
+| 幼兒喵 | 育兒與幼教資訊 | 公開 2 篇指南，整理產假與育兒假變動，以及幼教薪資調整。家長與教保人員可查適用時間、條件與相關資訊。 | [產假與育兒假](https://kidsmeow.com.tw/articles/maternity-leave-14-weeks-parental-leave-2027/) · [幼教薪資](https://kidsmeow.com.tw/articles/preschool-teacher-pay-2027/) |
+| 美髮喵 | 搜尋與導覽 | 網站地圖由 78 增至 88 個網址，新增 10 篇指南。讀者可查漂髮卡色、Bob 剪裁、燙髮、護髮和髮廊計價。 | [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [漂髮卡色](https://hairmeow.com.tw/articles/bleach-color-banding-box-dye/) · [髮廊計價](https://hairmeow.com.tw/articles/taiwan-hair-salon-price-breakdown/) |
+| 美睫喵 | 搜尋與導覽 | 網站地圖由 70 增至 78 個網址，新增 8 個台灣、日本和韓國的設計師或工作室介紹。讀者可按地區比較作品與風格。 | [網站地圖](https://lashmeow.com.tw/sitemap.xml) · [台灣工作室](https://lashmeow.com.tw/designers/taiwan/1111-studio/) · [日本設計師](https://lashmeow.com.tw/designers/nishimoto-anmy/) |
+| 美甲喵 | 搜尋與導覽 | 網站地圖由 67 增至 77 個網址，納入 3 篇款式指南和 7 個台灣設計師或工作室介紹。讀者可查貓眼、單色及足部款式，也可瀏覽在地作品。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [貓眼款式](https://nailmeow.com.tw/articles/french-starry-cat-eye-guide/) · [台灣工作室](https://nailmeow.com.tw/designers/tw-aura-artnail/) |
+
 ## 2026-12-20
 
 | 站點 | 分類 | 更新 | 公開來源 |
