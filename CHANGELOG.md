@@ -9,6 +9,40 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-27
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| 房仲喵 | 網站重啟與工具 | 新版首頁已可公開讀取，站圖由 3 增至 10 個網址。買賣方可查驗房仲資格、比較服務，房仲可使用 AI 工作平台、範本與店務損益試算。 | [房仲喵首頁](https://realestateagentmeow.com.tw/) · [房仲資格查驗](https://realestateagentmeow.com.tw/verify/) · [房仲比較表](https://realestateagentmeow.com.tw/compare-agents/) · [房仲 AI 工作平台](https://realestateagentmeow.com.tw/ai-workshop/) |
+| 泰國喵 | 長住工具與指南 | 首頁新增泰國長住年度預算試算器和常見問題入口。讀者可按生活費、簽證、保險及一次性安家支出估算年度和月均成本。 | [泰國喵首頁](https://thailandmeow.com.tw/) · [長住預算試算器](https://thailandmeow.com.tw/tools/long-stay-budget/) · [常見問題](https://thailandmeow.com.tw/faq/) |
+| 里長喵 | 本屆名單與首頁導覽 | 首頁更新本屆里長名單說明，並新增里長工具箱入口。讀者可從縣市查本屆名單，或開啟日常服務工具。 | [里長喵首頁](https://villagemeow.com.tw/) · [里長工具箱](https://villagemeow.com.tw/tools/) |
+| 地址喵 | 首頁導覽 | 首頁新增台南地址的延伸查詢入口。讀者可沿地址查里別、歷屆里長名冊、學區及人口戶數資料。 | [地址喵首頁](https://addressmeow.com.tw/) |
+| 公司喵 | 首頁導覽 | 首頁新增公司公開資料的查詢範例。讀者可循入口核對總公司與分公司統編，並查看決標公告及專利查詢範例。 | [公司喵首頁](https://companymeow.com.tw/) |
+| 生日喵 | 首頁導覽 | 首頁新增生日日期與慶生安排的指南入口。讀者可按需求先核對日曆或規劃慶祝方式。 | [生日喵首頁](https://birthdaymeow.com.tw/) · [生日日期與慶生安排](https://birthdaymeow.com.tw/guides/calendar-or-celebration-plan-first/) |
+| 食安喵 | 資料同步 | 首頁顯示公開資料同步日期更新到 12 月 27 日，讀者可以核對食品、業者及食安事件資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| 天氣防災喵 | 內容修訂 | 停班停課雨量標準指南標示 12 月 27 日更新。讀者可查 22 縣市的門檻對照，並了解主管機關公告與雨量門檻的關係。 | [停班停課雨量標準](https://weathermeow.com.tw/articles/rainfall-suspension-standards-2026/) |
+| 藥品喵 | 搜尋與導覽 | 12 月 27 日核對，網站地圖新增 2 篇已可公開讀取的給付指南。讀者可進入生物相似性藥品及 Ozempic 相關說明。 | [生物相似性藥品給付](https://drugmeow.com.tw/articles/biosimilar-nhi-coverage-2026/) · [Ozempic 給付說明](https://drugmeow.com.tw/articles/ozempic-nhi-2027/) |
+| 美髮喵 | 搜尋與導覽 | 網站地圖由 138 增至 148 個網址，新增 10 篇指南的入口，讀者可查髮型試搭、護髮及髮型案例。 | [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [AI 髮型試搭](https://hairmeow.com.tw/articles/ai-hairstyle/) |
+| 美甲喵 | 搜尋與導覽 | 網站地圖由 97 增至 107 個網址，新增 10 篇指南的入口。讀者可查極光鏡面等款式及居家光療的成本。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [極光鏡面美甲](https://nailmeow.com.tw/articles/aurora-chrome-guide/) · [居家光療成本](https://nailmeow.com.tw/articles/diy-gel-cost-guide/) |
+| 充電喵 | 內容發布 | 公開「尖峰快充36度486元，為什麼快追上油錢？離峰假日一次算給你看」。車主可查充換電設施、活動和使用方式。 | [尖峰快充36度486元，為什麼快追上油錢？離峰假日一次算給你看](https://chargingmeow.com.tw/articles/public-fast-charging-price-peak-offpeak/) |
+| 公司喵 | 內容發布 | 公開「供應商說『已量產』，怎麼查有沒有出貨？從台表科年報讀懂產品進度」。讀者可從代表頁查閱細節與原文所列來源。 | [供應商說「已量產」，怎麼查有沒有出貨？從台表科年報讀懂產品進度](https://companymeow.com.tw/articles/supplier-production-shipment-evidence/) |
+| 徵信喵 | 內容發布 | 公開「收到資安研討會邀請，怎麼查主辦單位和報名頁？」。讀者可辨認風險訊號並查後續處理管道。 | [收到資安研討會邀請，怎麼查主辦單位和報名頁？](https://detectivemeow.com.tw/articles/palo-alto-networks-security-conference-agenda-guide/) |
+| ESG喵 | 內容發布 | 公開「TIP台灣永續評鑑拿到CCC怎麼讀？得分率、排名與扣分項要分開看」。讀者可從代表頁查閱細節與原文所列來源。 | [TIP台灣永續評鑑拿到CCC怎麼讀？得分率、排名與扣分項要分開看](https://esgmeow.com.tw/learn/esg-rating-ccc-how-to-read/) |
+| 考試喵 | 內容發布 | 公開 5 篇內容，包括「116 年會考報名、准考證與考試時間表」、「會考個人序位怎麼查、志願怎麼填」。應考人可查考試資訊、時程或準備方式。 | [116 年會考報名、准考證與考試時間表](https://exammeow.com.tw/articles/cap-116-registration-admission-ticket-guide/) · [會考個人序位怎麼查、志願怎麼填](https://exammeow.com.tw/articles/cap-rank-percentile-and-choice-filling-guide/) · [會考成績查詢與複查](https://exammeow.com.tw/articles/cap-score-lookup-and-review-guide/) |
+| 移民喵 | 內容發布 | 公開「在美國想反映社區問題，該找誰？以舊金山為例」。讀者可從代表頁查閱細節與原文所列來源。 | [在美國想反映社區問題，該找誰？以舊金山為例](https://immigrationmeow.com.tw/articles/chinese-american-civic-participation-channels/) |
+| 法律喵 | 內容發布 | 公開 3 篇內容，包括「AI 供應鏈風險怎麼盤？模型、資料與外包服務的清單」、「租賃契約公證有什麼用？費用、流程與強制執行效力」。讀者可從代表頁查閱細節與原文所列來源。 | [AI 供應鏈風險怎麼盤？模型、資料與外包服務的清單](https://lawmeow.com.tw/articles/ai-supply-chain-risk-inventory/) · [租賃契約公證有什麼用？費用、流程與強制執行效力](https://lawmeow.com.tw/articles/lease-notarization/) · [AI 時代營業秘密怎麼管？數位資料分級與保護清單](https://lawmeow.com.tw/articles/trade-secret-digital-asset-protection/) |
+| 營養喵 | 內容發布 | 公開「老年人蛋白質攝取量要多少？肌少症預防與腎功能注意」。讀者可對照營養資料、研究限制與食物選擇。 | [老年人蛋白質攝取量要多少？肌少症預防與腎功能注意](https://nutrimeow.com.tw/articles/elderly-protein-intake/) |
+| 海況喵 | 內容發布 | 公開「綠島浮潛費用多少？三家公告價與比價重點」。讀者可從代表頁查閱細節與原文所列來源。 | [綠島浮潛費用多少？三家公告價與比價重點](https://oceanmeow.com.tw/articles/green-island-snorkeling-cost/) |
+| 停車喵 | 內容發布 | 公開「2027 台灣燈會停車」。駕駛可查停車地點、費率或使用方式。 | [2027 台灣燈會停車](https://parkingmeow.com.tw/articles/taiwan-lantern-festival-parking/) |
+| 加油喵 | 內容發布 | 公開「2040年會禁售燃油汽機車嗎？交通部否認，2030審驗限制只是討論案」。車主可查加油方式、油價及回饋條件。 | [2040年會禁售燃油汽機車嗎？交通部否認，2030審驗限制只是討論案](https://petrolmeow.com.tw/articles/no-ban-fuel-vehicles-clarification-2026/) |
+| 心理諮商喵 | 內容發布 | 公開「天天看盤越看越焦慮？暫停投資資訊前先設好這幾件事」。讀者可認識議題並查可用資源。 | [天天看盤越看越焦慮？暫停投資資訊前先設好這幾件事](https://psychmeow.com.tw/articles/investment-information-break/) |
+| 物流喵 | 內容發布 | 公開 3 篇內容，包括「國際包裹運費怎麼算？重量、材積與附加費估算方法」、「楊梅梅獅路二段OMEGA智慧物流預計2030年啟用」。寄件者可核對運送方式、費率或出貨流程。 | [國際包裹運費怎麼算？重量、材積與附加費估算方法](https://shipmeow.com.tw/guide/international-parcel-shipping-cost/) · [楊梅梅獅路二段OMEGA智慧物流預計2030年啟用](https://shipmeow.com.tw/guide/omega-smart-warehouse-taoyuan-yangmei-2030/) · [郵局國際包裹箱子尺寸有哪些？選箱、材積重與包裝限制](https://shipmeow.com.tw/guide/post-office-parcel-box-sizes/) |
+| 運動喵 | 內容發布 | 公開「新年運動撐不到三月？用『何時何地做什麼』設計撐得下去的習慣」。讀者可規劃運動活動、觀賽或場館使用。 | [新年運動撐不到三月？用「何時何地做什麼」設計撐得下去的習慣](https://sportmeow.com.tw/articles/new-year-exercise-habit-design/) |
+| 台灣交通喵 | 內容發布 | 公開 2 篇內容，包括「2027 年 228 連假交通」、「2027 台灣燈會怎麼去」。旅客可按出發時間和地點核對交通安排。 | [2027 年 228 連假交通](https://twtransitmeow.com.tw/articles/228-holiday-traffic/) · [2027 台灣燈會怎麼去](https://twtransitmeow.com.tw/articles/taiwan-lantern-festival-transport/) |
+| 大學喵 | 內容發布 | 公開 10 篇內容，包括「AI Di+大學伴要做什麼」、「AI 可以代寫了，大學作業還要自己寫嗎？哪些能用、哪些要標註」。考生與學生可查校園和申請資訊。 | [AI Di+大學伴要做什麼](https://universitymeow.com.tw/articles/ai-di-plus-online-tutor-university-student-guide/) · [AI 可以代寫了，大學作業還要自己寫嗎？哪些能用、哪些要標註](https://universitymeow.com.tw/articles/ai-writing-university-assignments/) · [輔仁大學轉學考怎麼準備？寒假與暑假時程、資格和筆試科目](https://universitymeow.com.tw/articles/fu-jen-university-transfer-exam/) |
+| 里長喵 | 內容發布 | 公開 4 篇內容，包括「台中停水怎麼查到門牌？台水公告與 1910 查詢指南」、「台中停水去哪裡取水？查臨時供水站和水車時間」。讀者可從代表頁查閱細節與原文所列來源。 | [台中停水怎麼查到門牌？台水公告與 1910 查詢指南](https://villagemeow.com.tw/articles/taichung-water-outage-46-hours-affected-areas-guide/) · [台中停水去哪裡取水？查臨時供水站和水車時間](https://villagemeow.com.tw/articles/taichung-water-outage-water-stations-pump-restart-guide/) · [村里長候選人政治獻金會計報告書](https://villagemeow.com.tw/articles/village-chief-political-donation-report/) |
+| XMY（xmy.tw） | 內容發布 | 公開 6 篇研究與指南，涵蓋購屋貸款預審、農會房貸、中古屋交屋查驗，以及備份還原、雲端檔案復原及 AI 搜尋能見度。讀者可按買房或經營網站的需求核對步驟。 | [房貸預審](https://xmy.tw/articles/mortgage-preapproval-checklist) · [中古屋查驗](https://xmy.tw/articles/used-home-inspection-handover-checklist) · [備份還原](https://xmy.tw/articles/backup-restore-ransomware-checklist) |
+
 ## 2026-12-26
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -52,6 +86,7 @@
 | 飲水喵 | 內容發布 | 公開「嘉明湖登山口別指望遊客中心補水」。讀者可核對供水設備或補水安排。 | [嘉明湖登山口別指望遊客中心補水](https://watermeow.com.tw/articles/xiangyang-closed-water-toilet-jiaminghu/) |
 | XMY（xmy.tw） | 內容發布 | 公開 4 篇內容，包括「公司讓AI代理動手前先問5件事」、「Redis遭人用竊得的GitHub權杖塞惡意流程」。讀者可從代表頁查閱細節與原文所列來源。 | [公司讓AI代理動手前先問5件事](https://xmy.tw/articles/ai-agent-guardrail-taiwan-2026) · [Redis遭人用竊得的GitHub權杖塞惡意流程](https://xmy.tw/articles/github-account-compromise-ci-secret-protection) · [PHP修補兩個mod_php重大漏洞](https://xmy.tw/articles/php-apache-mod-php-vulnerability-check) |
 | 月子喵 | 內容發布 | 公開「哺乳期便秘想吃藥，母乳要停嗎？先問醫師藥師這4件事」。照顧者可查產後與育兒相關資訊。 | [哺乳期便秘想吃藥，母乳要停嗎？先問醫師藥師這4件事](https://yuezimeow.com.tw/articles/breastfeeding-medication-safety-check/) |
+| XMY（xmy.tw） | 內容發布 | 補登 9 篇房地產研究與購屋指南，涵蓋實價登錄、淹水風險、預售屋付款階段及各地兩房市場。讀者可查成交條件、付款時程及看屋前的風險。 | [實價登錄怎麼查？用同建案兩筆成交比房型、樓層和車位](https://xmy.tw/articles/actual-price-registration-taiwan-lookup) · [買房前怎麼查淹水風險？用淹水潛勢圖、積水紀錄和地下室現勘](https://xmy.tw/articles/flood-risk-map-guide) · [預售屋訂金、簽約款和工程款怎麼付？一張假設付款表看懂](https://xmy.tw/articles/presale-contract-payment-stages) |
 
 ## 2026-12-25
 
