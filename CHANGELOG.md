@@ -9,6 +9,20 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-28
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| ALLinAI 商學院 | 台灣 AI 廠商與創辦人目錄 | 公開可搜尋與篩選的台灣 AI 目錄，列出 136 個組織。網站地圖新增目錄總覽、13 個公司詳頁及 5 個創辦人詳頁。18 個詳頁有主題圖及替代文字，讀者可比較業務方向並開啟個別資料。 | [台灣 AI 目錄](https://allinai.com.tw/taiwan-ai-directory/) · [亞太智能機器](https://allinai.com.tw/taiwan-ai-directory/companies/apmic/) · [麟數據科技](https://allinai.com.tw/taiwan-ai-directory/companies/lndata/) |
+| XMY（xmy.tw） | 房地產研究與實用指南 | 公開 15 篇研究與指南，涵蓋建商與各地建案、買房持有成本、老屋文件、賣房委託、住宅保險，以及 AI 助理比較和農機補助。讀者可查代表建案、辦理資料與比較項目。 | [買房持有成本](https://xmy.tw/articles/home-ownership-costs-taiwan) · [老屋文件](https://xmy.tw/articles/house-tax-certificate-vs-building-transcript) · [賣房房仲比較](https://xmy.tw/articles/real-estate-broker-seller-agreement-comparison) · [AI 助理比較](https://xmy.tw/articles/ai-assistant-comparison-taiwan) |
+| 商圈喵 | 店家營業資訊 | 公開儂特利仁愛店最後營業日的整理，讀者出發前可核對店家公告與最後點餐時間。 | [仁愛店營業資訊](https://shoppingareameow.com.tw/articles/lotteria-renai-store-last-day/) |
+| 大學喵 | 學習工具指南 | 公開 libwy 二維數學式顯示指南。學生可查工具可處理的公式格式，以及如何檢查顯示結果。 | [libwy 二維數學式](https://universitymeow.com.tw/articles/libwy-2d-math-expression/) |
+| 稅務喵 | 內容修訂 | 地價稅超商繳款指南更新逾期處理說明，網站地圖也標示二代健保補充保費頁更新。讀者可查超商繳款保存文件、逾期補繳方式，以及補充保費的所得類別與計算範例。 | [地價稅繳款指南](https://taxmeow.com.tw/articles/land-value-tax-convenience-store-payment-receipt-transaction-slip-keep-5-years/) · [補充保費說明](https://taxmeow.com.tw/nhi-supplementary-premium/) |
+| 物流喵 | 寄件指南閱讀體驗 | 黑貓寄件指南加入閱讀段落及站內連結的使用量測，供網站了解讀者停留及下一步操作情況。 | [黑貓寄件指南](https://shipmeow.com.tw/guide/tcat-room-shipping-step-by-step/) |
+| 美髮喵 | 搜尋與導覽 | 網站地圖由 148 增至 156 個網址，納入 8 篇髮型與整理指南。讀者可查瀏海整理、電棒選擇及到店前的溝通準備。 | [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [電棒選擇](https://hairmeow.com.tw/articles/curling-iron-model-guide/) · [到店前準備](https://hairmeow.com.tw/articles/hair-visit-notes/) |
+| 美甲喵 | 搜尋與導覽 | 網站地圖由 107 增至 117 個網址，納入 10 篇指南。讀者可查日本及韓國的預約方式、款式參考與如何準備給設計師看的照片。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [日本美甲預約](https://nailmeow.com.tw/articles/japan-nail-booking-guide/) · [美甲參考照片](https://nailmeow.com.tw/articles/nail-reference-photo-guide/) |
+| 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 28 日，讀者可核對食品、業者及食安事件的資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+
 ## 2026-12-27
 
 | 站點 | 分類 | 更新 | 公開來源 |
