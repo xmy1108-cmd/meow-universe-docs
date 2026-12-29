@@ -9,6 +9,21 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-29
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| XMY（xmy.tw） | 房地產研究 | 公開 12 篇建商及建案研究，涵蓋北中南多地。讀者可用代表建案查案址、建照、使用用途與實價，部分文章示範如何拆算車位價格。 | [三峽長月](https://xmy.tw/articles/changyue-sanxia-construction-records) · [臺中清水敦皇](https://xmy.tw/articles/dunhuang-qingshui-taichung) · [高雄苓雅若谷](https://xmy.tw/articles/ruogu-lingya-kaohsiung) · [嘉義梠藝建設](https://xmy.tw/articles/luyi-construction-chiayi-projects) |
+| ALLinAI 商學院 | 目錄擴充與搜尋 | 台灣 AI 目錄新增 110 個公司詳頁及 65 個創辦人詳頁，讀者可由目錄開啟個別資料、比較業務方向。網站地圖另納入其中 10 個詳頁，包括 6 個公司及 4 個創辦人頁面。 | [台灣 AI 目錄](https://allinai.com.tw/taiwan-ai-directory/) · [安提國際](https://allinai.com.tw/taiwan-ai-directory/companies/aetina/) · [網站地圖](https://allinai.com.tw/sitemap.xml) |
+| ALLinAI 商學院 | 文章主圖與無障礙 | 332 篇既有文章換上對應主題的專屬插圖，同步更新分享預覽和繁中替代文字。讀者可由主圖辨識文章主題，也能透過螢幕閱讀器取得圖片描述。 | [AI 例行工作排程](https://allinai.com.tw/knowledge/ai-agent/ai-routine-tasks-daily-weekly-monthly-triage/) · [Gemini 代理入門](https://allinai.com.tw/knowledge/ai-agent/gemini-agent-workspace-first-tasks/) · [AI 程式驗收](https://allinai.com.tw/knowledge/ai-learning/ai-coding-spec-acceptance-tests/) |
+| 台灣房地產喵 | 買賣試算與行情標示 | 公開買房支出比較、售屋淨額試算與找房需求單。讀者可並排比較最多四戶的入住備款與每月支出、估算整修前後的售屋淨額，並整理看屋筆記。首頁也標明站內歷史行情的截止日，提供官方最新實價查詢入口。 | [買賣試算與需求單](https://housemeow.com.tw/tools/home-plan/) · [台灣房地產喵首頁](https://housemeow.com.tw/) |
+| 公園喵 | 活動與交通指南 | 公開臺北元旦升旗路跑指南。參加者可查市民廣場活動、仁愛路交管、公車改道及到場方式。 | [臺北元旦升旗路跑](https://parkmeow.com.tw/articles/taipei-new-year-flag-run-traffic-2027/) |
+| 商圈喵 | 店家營業指南 | 公開小北百貨分店營業時間查詢指南，以台南科工店為例，說明出發前如何確認各分店營業時間。 | [查分店營業時間](https://shoppingareameow.com.tw/articles/store-branch-hours-verification/) |
+| 大學喵 | 升學資料指南 | 公開政大研究所報名人數查詢指南，考生可按 115、116 學年度及系所查找碩士班報名統計。 | [政大研究所報名人數](https://universitymeow.com.tw/articles/nccu-graduate-115-application-numbers/) |
+| 美甲喵 | 搜尋與導覽 | 網站地圖由 117 增至 127 個網址，補入 10 篇既有指南。讀者可查法式、韓系及季節配色、課程選擇和服務定價。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [法式美甲變化](https://nailmeow.com.tw/articles/french-tip-variations-guide/) · [美甲課程選擇](https://nailmeow.com.tw/articles/nail-course-guide/) |
+| 診所喵 | 網址與網站地圖 | 醫療院所導覽網站地圖移除 2 個已回傳 404 的舊網址，搜尋引擎可由更新後的清單發現仍可瀏覽的院所導覽頁。 | [院所導覽網站地圖](https://clinicmeow.com.tw/sitemap-doctor-hubs.xml) |
+| 食安喵 | 資料同步 | 首頁的公開資料同步日期更新為 12 月 29 日，讀者可核對食品、業者及食安事件的資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+
 ## 2026-12-28
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -22,6 +37,9 @@
 | 美髮喵 | 搜尋與導覽 | 網站地圖由 148 增至 156 個網址，納入 8 篇髮型與整理指南。讀者可查瀏海整理、電棒選擇及到店前的溝通準備。 | [網站地圖](https://hairmeow.com.tw/sitemap.xml) · [電棒選擇](https://hairmeow.com.tw/articles/curling-iron-model-guide/) · [到店前準備](https://hairmeow.com.tw/articles/hair-visit-notes/) |
 | 美甲喵 | 搜尋與導覽 | 網站地圖由 107 增至 117 個網址，納入 10 篇指南。讀者可查日本及韓國的預約方式、款式參考與如何準備給設計師看的照片。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [日本美甲預約](https://nailmeow.com.tw/articles/japan-nail-booking-guide/) · [美甲參考照片](https://nailmeow.com.tw/articles/nail-reference-photo-guide/) |
 | 食安喵 | 資料同步 | 首頁公開資料同步日期更新為 12 月 28 日，讀者可核對食品、業者及食安事件的資料時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| 幼兒喵 | 園所查詢指南 | 公開 2 篇園所查詢指南，涵蓋中壢百合精緻及永康輔仁。家長可分辨幼兒園與托嬰中心，並依正式園名查園籍與費用。 | [中壢百合精緻](https://kidsmeow.com.tw/articles/baihe-jingzhi-kindergarten-vs-nursery/) · [永康輔仁](https://kidsmeow.com.tw/articles/yongkang-fu-ren-preschool-id-check/) |
+| 物流喵 | 保稅案件查詢指南 | 公開科技產業園區 e 路通的保稅案件查詢指南。廠商可先核對 2027 年 1 月 5 日起啟用的查詢入口及適用案件。 | [保稅案件查詢指南](https://shipmeow.com.tw/guide/tip-bonded-approval-query-2027/) |
+| 商圈喵 | 商場動態與購物指南 | 公開 2 篇文章，整理環球購物中心與 JR 東日本旗下公司的合作進度，以及查詢離島免稅菸酒購買紀錄的準備事項。 | [環球與 JR 東日本合作](https://shoppingareameow.com.tw/articles/global-mall-jr-station-retail-mou/) · [離島免稅購買紀錄](https://shoppingareameow.com.tw/articles/offshore-duty-free-tobacco-alcohol-records/) |
 
 ## 2026-12-27
 
