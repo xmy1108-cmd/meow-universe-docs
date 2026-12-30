@@ -9,6 +9,18 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-30
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| 考試喵 | 技能檢定指南 | 公開 2 篇 2027 年技能檢定指南，整理報名費調整、改採電腦測試的職類及各梯次注意事項。考生可在報名前比對費用、測試方式和練習資源。 | [收費調整](https://exammeow.com.tw/articles/skill-test-fee-increase-2027/) · [電腦測試指南](https://exammeow.com.tw/articles/skill-test-online-exam-2027/) |
+| ALLinAI 商學院 | 目錄搜尋 | 台灣 AI 目錄將 10 個既有詳頁開放供搜尋引擎索引，並加入網站地圖，涵蓋 8 家公司與 2 位創辦人，讓搜尋引擎更容易發現這些資料頁。 | [台灣 AI 目錄](https://allinai.com.tw/taiwan-ai-directory/) · [意藍資訊](https://allinai.com.tw/taiwan-ai-directory/companies/opview/) · [網站地圖](https://allinai.com.tw/sitemap.xml) |
+| 航空喵 | 職涯指南修訂 | 機場地勤與運務指南補上管制區背景查核、保安訓練與輪班休息的說明。求職者可在應徵前了解場站工作的資格與安排。 | [機場地勤與運務](https://aviationmeow.com.tw/jobs/ground-service/) |
+| AI影音喵 | 網站地圖 | 12 月 30 日核對網站地圖由 140 增至 144 個網址，納入 4 篇既有指南，涵蓋電子報轉 YouTube、影像生成預算、ComfyUI 與 n8n 工作流，以及 Fooocus 相容性排查。 | [網站地圖](https://aivediomeow.com.tw/sitemap.xml) · [電子報轉 YouTube](https://aivediomeow.com.tw/guides/ai-newsletter-to-youtube-transcript-and-sources) · [Fooocus 排查](https://aivediomeow.com.tw/tutorials/fooocus-rtx50-pytorch-sm120-checklist) |
+| 美甲喵 | 網站地圖 | 網站地圖由 127 增至 137 個網址，納入 10 篇既有指南。讀者可查約會、畢業與旅行等場合的款式建議，也能比較指甲油、凝膠與足部美甲的費用和維持時間。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [指甲油與凝膠比較](https://nailmeow.com.tw/articles/polish-versus-gel-guide/) · [足部美甲](https://nailmeow.com.tw/articles/pedicure-price-guide/) |
+| 頂讓喵 | 網站地圖 | 12 月 30 日核對指南網站地圖由 41 增至 51 個網址，納入 10 篇既有餐飲設備指南。準備開店或接手店面的人可查飲料店、火鍋店及二手廚具的驗收項目。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [飲料店設備](https://takeovermeow.com.tw/guide/articles/bubble-tea-shop-equipment-checklist/) · [二手洗碗機](https://takeovermeow.com.tw/guide/articles/used-commercial-dishwasher-guide/) |
+| 食安喵 | 資料同步 | 首頁標示的公開資料最後同步日期由 12 月 29 日更新為 12 月 30 日，方便讀者核對食品、業者及食安事件資料的時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+
 ## 2026-12-29
 
 | 站點 | 分類 | 更新 | 公開來源 |
