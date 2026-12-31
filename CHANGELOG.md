@@ -9,6 +9,26 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2026-12-31
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| 充電喵 | 充電指南 | 公開台灣電動車充電業者指南。車主可比較常走路線的站點覆蓋，並查國道服務區充電業者與行前準備。 | [台灣充電業者指南](https://chargingmeow.com.tw/articles/taiwan-ev-charging-operators-2026/) |
+| 停車喵 | 停車指南修訂 | 更新高雄夢時代停車指南，補充消費折抵流程、卡友優惠、離場前繳費與假日交通建議，方便訪客規劃停車時間。 | [高雄夢時代停車指南](https://parkingmeow.com.tw/articles/dream-mall-parking/) |
+| 照護喵（Care喵） | 長照指南修訂 | 更新長照積分查詢、長照險條款兩篇指南。長照人員可區分積分與課程進度的查詢入口，投保人可核對給付條件、免責期與不賠事項。 | [長照積分查詢](https://caremeow.com.tw/articles/ltc-credits-query-guide/) · [長照險條款](https://caremeow.com.tw/articles/ltc-insurance-pitfalls/) |
+| 勞工喵 | 法規與試算說明 | 更新規則版本頁，標示兩項 2027 年 1 月 1 日施行的修正，說明育嬰留停試算及失業給付資格前測如何依日期選用規則。 | [法規版本與參數](https://labormeow.com.tw/rules-version/) |
+| 稅務喵 | 補充保費試算修正 | 兼職薪資補充保費試算改依實際給付日切換 2026 與 2027 年門檻，總覽同步補充新門檻說明。先前試算過 2027 年給付的讀者可重新計算。 | [兼職薪資試算](https://taxmeow.com.tw/nhi-supplementary-premium/part-time/) · [補充保費總覽](https://taxmeow.com.tw/nhi-supplementary-premium/) |
+| 物流喵 | 首頁與詢價導覽 | 12 月 31 日核對首頁新增 3 組物流詢價說明，涵蓋固定出貨、跨境貨運與常溫或低溫倉儲。讀者可先備妥件數、尺寸、溫層與取送地，再向不同業者比價。 | [物流喵首頁](https://shipmeow.com.tw/) |
+| 加油喵 | 首頁牌價說明 | 12 月 31 日核對首頁調整油價入口與牌價說明，保留牌價日期並標示卡片價格的時效，方便讀者區分站內紀錄與站點現場售價。 | [加油喵首頁](https://petrolmeow.com.tw/) |
+| ALLinAI 商學院 | 目錄搜尋 | 台灣 AI 目錄再開放 10 個既有公司詳頁供搜尋引擎索引，並加入網站地圖，讓搜尋引擎更容易發現這批公司資料。 | [台灣 AI 目錄](https://allinai.com.tw/taiwan-ai-directory/) · [慧穩科技](https://allinai.com.tw/taiwan-ai-directory/companies/tw-ai-016/) · [網站地圖](https://allinai.com.tw/sitemap.xml) |
+| 喵宇宙共同平台 | 文章署名與日期 | 在停車喵、幼兒喵、運動喵、照護喵、科技執法喵、當兵喵、加油喵、回收喵、藥品喵、生日喵、心理諮商喵、台灣房地產喵、充電喵、夜市喵、公廁喵、物流喵、捐血喵的公開文章樣本，核對到更新後的編輯或審核標示，以及供搜尋引擎讀取的日期欄位。讀者可在文內查看相關署名與日期。 | [幼兒喵選園清單](https://kidsmeow.com.tw/articles/2026-preschool-search-checklist/) · [房地產喵謄本指南](https://housemeow.com.tw/articles/national-land-e-transcript-5-steps/) · [公廁喵無障礙指南](https://toiletmeow.com.tw/articles/accessible-toilet-guide/) · [捐血喵入門指南](https://bloodmeow.com.tw/articles/first-time-blood-donation-guide/) |
+| 停車喵、回收喵、夜市喵 | 標籤搜尋與導覽 | 網站地圖分別增加 11、9、3 個可索引的主題頁，共 23 頁。讀者可按電動車停車、地方回收、節慶夜市及素食與過敏需求查找相關指南。 | [電動車停車](https://parkingmeow.com.tw/tag/ev-parking/) · [玻璃與陶瓷回收](https://recyclemeow.com.tw/tag/glass-ceramics/) · [夜市節慶與季節](https://nightmarketmeow.com.tw/tag/holidays-seasons/) |
+| 喵宇宙共同平台 | 附近工具與網站地圖 | 停車、充電、回收、捐血、夜市、加油及公廁共 7 站，將附近查詢頁移出網站地圖，公開頁也標示不供索引。讀者仍可直接開啟工具查詢附近設施。 | [附近停車場](https://parkingmeow.com.tw/nearby/) · [附近充電站](https://chargingmeow.com.tw/nearby/) · [附近捐血點](https://bloodmeow.com.tw/nearby/) · [附近公廁](https://toiletmeow.com.tw/nearby/) |
+| 診所喵 | 網址與網站地圖 | 院所導覽網站地圖移除 1 個已回傳 404 的舊網址，搜尋引擎可從更新後的清單發現仍可瀏覽的導覽頁。 | [院所導覽網站地圖](https://clinicmeow.com.tw/sitemap-doctor-hubs.xml) |
+| 美甲喵 | 網站地圖 | 12 月 31 日核對網站地圖由 137 增至 147 個網址，納入 10 篇既有指南，涵蓋訂製穿戴甲、指名費、卸甲交接與作品拍攝，方便讀者比較到店前要確認的項目。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [訂製穿戴甲](https://nailmeow.com.tw/articles/custom-press-on-guide/) · [跨店卸甲](https://nailmeow.com.tw/articles/other-salon-removal-guide/) |
+| 頂讓喵 | 網站地圖 | 12 月 31 日核對指南網站地圖由 51 增至 61 個網址，納入 10 篇既有餐飲設備指南。接手店面的讀者可查搬運、層架、濾水及二手設備驗收。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [設備搬運準備](https://takeovermeow.com.tw/guide/articles/used-equipment-moving-prep-checklist/) · [濾水設備交接](https://takeovermeow.com.tw/guide/articles/water-filter-handover-for-restaurants/) |
+| 食安喵 | 資料同步 | 首頁標示的公開資料最後同步日期更新為 12 月 31 日，方便讀者核對食品、業者及食安事件資料的時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+
 ## 2026-12-30
 
 | 站點 | 分類 | 更新 | 公開來源 |
