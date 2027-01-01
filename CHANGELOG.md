@@ -9,6 +9,42 @@
 - 一次更新以正式頁面或公開公告為依據。可公開說明的技術維護寫成讀者看得懂的摘要；僅限內部的詳細維運資訊仍留在各工作來源。
 - 發布時更新本文件。每日盤點補登可核對的漏項；同一變更按站點、日期與內容去重。
 
+## 2027-01-01
+
+| 站點 | 分類 | 更新 | 公開來源 |
+| --- | --- | --- | --- |
+| 台灣房地產喵 | 社區查詢與比較 | 1 月 1 日核對首頁新增台南社區情報中心入口，涵蓋六區 100 個社區。讀者可按公園、採買、公車、學校與醫療距離排序，開啟生活機能地圖並比較最多四個社區。 | [台南社區情報中心](https://housemeow.com.tw/tools/community/tainan/) · [首頁](https://housemeow.com.tw/) |
+| 台灣交通喵 | 交通指南 | 文章網站地圖新增 7 篇可讀指南，涵蓋捷運兒童及學生票、北北基計程車、機票退票、AI 通勤、5G 導航及鐵道資安。台北到台中的高鐵與台鐵比較也有更新，方便旅客查票價與行前安排。 | [文章網站地圖](https://twtransitmeow.com.tw/sitemap-articles.xml) · [捷運兒童票](https://twtransitmeow.com.tw/articles/mrt-child-fare/) · [高鐵與台鐵比較](https://twtransitmeow.com.tw/articles/taipei-taichung-hsr-vs-tra/) |
+| 停車喵 | 停車指南 | 公開 3 篇指南，涵蓋三重興華公園停車場、蘇澳港旅客中心及 AI 停車答案查證，另更新 3 篇國道拖吊、人行道停車與台南大型重機停車指南。讀者可查停車場費率、通報流程及停車規定。 | [興華公園停車場](https://parkingmeow.com.tw/articles/sanchong-xinghua-park-underground-parking/) · [AI 停車查證](https://parkingmeow.com.tw/articles/ai-parking-answer-verification/) · [國道拖吊](https://parkingmeow.com.tw/articles/highway-towing/) |
+| 勞工喵 | 勞動與公教指南 | 公開 4 篇指南，涵蓋公務員加班、軍公教待遇、缺工就業獎勵與教師育兒假。另更新 4 篇徵才薪資揭露、請假分類、育兒減工時與工資組成說明，方便讀者按身分查適用條件。 | [公務員加班](https://labormeow.com.tw/articles/civil-servant-overtime-pay-2027/) · [缺工就業獎勵](https://labormeow.com.tw/articles/shortage-job-incentive-2027/) · [請假分類](https://labormeow.com.tw/articles/leave-types-overview/) |
+| 大學喵 | 學習指南與主題導覽 | 公開 3 篇上班族進修、數據分析作品集與技能練習指南，另有 23 個主題頁加入網站地圖。學生可依入學、選課、住宿、生活費及助學需求查資料。 | [進修方案](https://universitymeow.com.tw/articles/adult-learning-program-selection/) · [數據分析作品集](https://universitymeow.com.tw/articles/data-analysis-portfolio-business-question/) · [選課與學分](https://universitymeow.com.tw/tag/course-selection/) |
+| 幼兒喵 | 親子指南與主題導覽 | 公開 3 篇成長津貼、新竹市定點臨托與幼兒語言互動指南。網站地圖亦更新 15 個相關主題及標籤總覽，家長可由托育、津貼及語言發展主題查找。 | [定點臨托](https://kidsmeow.com.tw/articles/hsinchu-city-temporary-childcare-100-per-hour/) · [幼兒語言互動](https://kidsmeow.com.tw/articles/concrete-abstract-talk-with-preschoolers/) · [標籤總覽](https://kidsmeow.com.tw/tags/) |
+| 考試喵 | 考試指南 | 公開 3 篇汽機車筆試、小型車無號誌路口路考與教師資格考指南，另更新學測與初等考的應試時間及準備清單。 | [汽機車筆試](https://exammeow.com.tw/articles/car-motorcycle-license-written-test/) · [小型車路考](https://exammeow.com.tw/articles/car-road-test-unsignalized-intersection/) · [學測準備](https://exammeow.com.tw/articles/116-gsat-exam-checklist/) |
+| 照護喵（Care喵） | 長照指南與文章修正 | 公開臺北市敬老卡及愛心卡換卡指南，更新長照機構評鑑效期說明。另在 AD8 等 5 篇抽查文章核對到已移除與頁面審核欄位不一致的通用聲明。 | [敬老卡及愛心卡換卡](https://caremeow.com.tw/articles/taipei-senior-card-second-generation-exchange/) · [長照評鑑](https://caremeow.com.tw/articles/long-term-care-accreditation-validity-six-years-guide/) · [AD8 指南](https://caremeow.com.tw/articles/ad8-dementia-screening/) |
+| 診所喵 | 就醫指南與網址 | 更新跨院病歷互通的驗證進度與就醫前資料準備。院所導覽網站地圖也移除兩個網址，其中一頁仍可直接瀏覽但不供索引，另一頁已停用。 | [跨院病歷指南](https://clinicmeow.com.tw/articles/smart-hospitals-fhir-record-sharing-2026/) · [院所導覽網站地圖](https://clinicmeow.com.tw/sitemap-doctor-hubs.xml) |
+| 補助申辦喵 | 補助與政策指南 | 公開企業托育補助指南，更新元旦新制與預算進度整理。讀者可查申請條件、可補助項目與各項政策狀態。 | [企業托育補助](https://govmeow.com.tw/articles/employer-childcare-subsidy-2027/) · [元旦新制](https://govmeow.com.tw/articles/new-year-2027-measures-budget-status/) |
+| 健康喵 | 就醫指南 | 公開大腸鏡健保給付與無痛麻醉費用指南，整理自費項目和檢查前可向院所核對的問題。 | [大腸鏡費用指南](https://healthmeow.com.tw/articles/colonoscopy-nhi-coverage-sedation-cost/) |
+| 心理諮商喵 | 諮商方案指南 | 更新青壯世代心理支持方案指南，交代 2026 與 2027 年度的適用對象、辦理期程與申請方式。 | [青壯世代心理支持指南](https://psychmeow.com.tw/articles/youth-mental-health-support-program-guide/) |
+| 營養喵 | 營養與食安指南 | 網站地圖納入 2 篇可讀指南，涵蓋水產鎘限量與維生素 D 攝取參考值。讀者可查水產品項適用規範及營養標示單位換算。 | [丁香魚與水產鎘限量](https://nutrimeow.com.tw/articles/anchovy-cadmium-limit-adjustment/) · [維生素 D 攝取參考](https://nutrimeow.com.tw/articles/vitamin-d-intake/) |
+| 月子喵 | 育兒指南與主題導覽 | 更新 10 篇育兒津貼、產假、流產假與育兒留停指南，網站地圖另納入 8 個主題頁，方便家長按照護、孕產及育兒階段查找。 | [產假指南](https://yuezimeow.com.tw/articles/maternity-leave-8-weeks-prenatal-paternity-7-days/) · [留停續保](https://yuezimeow.com.tw/articles/parental-leave-insurance-premium-deferral-3-years/) · [新生兒照護主題](https://yuezimeow.com.tw/tag/newborn-care/) |
+| 稅務喵 | 稅務指南修訂 | 更新 15 篇遺產稅、贈與稅及發票獎金扣繳指南。讀者可依情境核對年度免稅額、申報程序、房屋估價與獎金扣繳說明。 | [遺產稅總覽](https://taxmeow.com.tw/articles/estate-tax-how-to-calculate/) · [贈與稅申報](https://taxmeow.com.tw/articles/gift-tax-filing-deadline-documents/) · [發票獎金扣繳](https://taxmeow.com.tw/articles/invoice-lottery-prize-tax-5000-withholding-20-percent/) |
+| 發票喵 | 兌獎指南 | 公開多筆小額消費發票的兌獎指南，讀者可查發票遭判定不予給獎的情況及申覆資料。 | [小額發票兌獎指南](https://receiptmeow.com.tw/guide/many-small-invoices-prize-denied/) |
+| 商圈喵 | 開店指南 | 公開 2 篇開店指南，整理自助洗衣加盟的設備與工程成本，以及店面調租時如何查租約和比對周邊租金。 | [自助洗衣加盟](https://shoppingareameow.com.tw/articles/self-service-laundry-franchise-cost/) · [店面租金調漲](https://shoppingareameow.com.tw/articles/store-rent-increase/) |
+| 生日喵 | 年分換算指南 | 更新民國與西元換算表，讀者可用 2027 年及民國 116 年對照出生年和歲數。 | [民國與西元換算](https://birthdaymeow.com.tw/guides/roc-year-to-western-birth-year/) |
+| 修繕喵 | 居家修繕指南 | 更新自來水水壓不足指南，依供水區域及問題範圍整理自查步驟與通報對象。 | [水壓不足指南](https://fixmeow.com.tw/articles/water-pressure-low-home-fix/) |
+| 移民喵 | 入境資訊更新 | 更新泰國觀光費指南，整理政策進度、可能適用的入境方式及出發前應查的官方資訊。 | [泰國觀光費指南](https://immigrationmeow.com.tw/articles/thailand-foreign-tourist-fee-450-baht-draft/) |
+| 天氣防災喵 | 地震查詢指南 | 更新震度分級說明，整理震度 5 弱、5 強的差異及官方震度表，方便讀者讀懂地震報告。 | [地震震度分級](https://weathermeow.com.tw/articles/earthquake-intensity-scale-table/) |
+| 露營喵 | 首頁查詢與訂位準備 | 1 月 1 日核對首頁加入露營方式的詢問項目。讀者可按免搭帳、車宿、露營車及供電需求準備詢問內容，再向營地核對。 | [露營喵首頁](https://campmeow.com.tw/) |
+| 家事喵 | 首頁與清潔服務導覽 | 1 月 1 日核對首頁新增清潔服務比較及詢價範例，涵蓋居家清潔、除黴、辦公室清潔與病媒防治。讀者可事先核對服務範圍、計價及驗收條件。 | [家事喵首頁](https://houseworkmeow.com.tw/) |
+| TW to JP | 首頁導覽 | 1 月 1 日核對首頁撤下「株式會社」的簡介與問答區，赴日商務讀者可由首頁的核心指南繼續查詢。 | [TW to JP 首頁](https://twtojp.com.tw/) |
+| ALLinAI 商學院 | 目錄搜尋 | 台灣 AI 目錄將 10 個既有詳頁開放供搜尋引擎索引並加入網站地圖，包括 2 家公司與 8 位創辦人，方便搜尋引擎發現個別頁面。 | [台灣 AI 目錄](https://allinai.com.tw/taiwan-ai-directory/) · [網站地圖](https://allinai.com.tw/sitemap.xml) |
+| 喵宇宙共同平台 | 文章署名與日期 | 1 月 1 日在日本交通喵、台股喵、里長喵、AI影音喵、洗錢防制喵、羽球喵、商務中心喵、露營喵、徵信喵、解夢喵、修繕喵、德國喵、高爾夫喵、補助申辦喵、健康喵、溫泉喵、家事喵、日本買房喵、韓國喵、勞工喵、汽旅喵、年菜喵、海況喵、公園喵、葡萄牙喵、益生菌喵、沙龍喵、睡眠喵、保健品喵、稅務喵、廟宇喵、大學喵、美股喵、飲水喵、福委喵、月子喵與星座喵的抽查頁核對到署名或審核標示及可機讀日期，方便讀者回查頁面來源與時效。 | [日本交通喵指南](https://jptransitmeow.com.tw/articles/thunderbird-kosei-line-wind-delay-hokuriku-transfer/) · [大學喵指南](https://universitymeow.com.tw/articles/adult-learning-program-selection/) · [年菜喵指南](https://newyeardishesmeow.com.tw/guides/how-many-dishes/) · [廟宇喵指南](https://templemeow.com.tw/articles/temple-crowd-original-post/) |
+| 喵宇宙共同平台 | 主題頁搜尋與導覽 | 1 月 1 日核對高爾夫喵、徵信喵、解夢喵、AI影音喵、家事喵、修繕喵、日本交通喵、海況喵與公園喵的網站地圖共補入 29 個主題頁。高爾夫喵另補入標籤總覽及編輯部頁面，汽旅喵與保健品喵也各加入編輯部頁面。 | [高爾夫喵標籤總覽](https://golfmeow.com.tw/tags) · [AI影音喵圖生影片](https://aivediomeow.com.tw/tag/image-to-video) · [日本交通喵北海道與東北](https://jptransitmeow.com.tw/tag/hokkaido-tohoku/) · [汽旅喵編輯部](https://motelmeow.com.tw/authors/editorial-team) |
+| 美甲喵 | 網站地圖 | 網站地圖補入 2 篇美甲店經營指南及 8 個設計師或工作室頁。讀者可查一人工作室開業與官網規劃，並從公開名錄找服務。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [一人美甲店指南](https://nailmeow.com.tw/articles/solo-nail-studio-guide/) · [美甲店官網指南](https://nailmeow.com.tw/articles/nail-website-guide/) |
+| 頂讓喵 | 網站地圖 | 1 月 1 日核對指南網站地圖由 61 增至 71 個網址，納入 10 篇既有指南。接手店面的人可查交接前後清單、二手設備防詐及水電瓦斯變更。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [接手第一週](https://takeovermeow.com.tw/guide/articles/first-week-after-takeover-checklist/) · [二手設備防詐](https://takeovermeow.com.tw/guide/articles/avoid-scams-buying-used-equipment-online/) |
+| 年菜喵 | 網站讀取修復 | 修正部分瀏覽器讀取頁面時發生的解壓縮錯誤，已用壓縮與未壓縮兩種方式核對首頁可正常回傳。 | [年菜喵首頁](https://newyeardishesmeow.com.tw/) |
+| 食安喵 | 資料同步 | 首頁標示的公開資料最後同步日期更新為 1 月 1 日，讀者可核對站內食品及食安事件資料的時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+
 ## 2026-12-31
 
 | 站點 | 分類 | 更新 | 公開來源 |
@@ -28,6 +64,14 @@
 | 美甲喵 | 網站地圖 | 12 月 31 日核對網站地圖由 137 增至 147 個網址，納入 10 篇既有指南，涵蓋訂製穿戴甲、指名費、卸甲交接與作品拍攝，方便讀者比較到店前要確認的項目。 | [網站地圖](https://nailmeow.com.tw/sitemap.xml) · [訂製穿戴甲](https://nailmeow.com.tw/articles/custom-press-on-guide/) · [跨店卸甲](https://nailmeow.com.tw/articles/other-salon-removal-guide/) |
 | 頂讓喵 | 網站地圖 | 12 月 31 日核對指南網站地圖由 51 增至 61 個網址，納入 10 篇既有餐飲設備指南。接手店面的讀者可查搬運、層架、濾水及二手設備驗收。 | [指南網站地圖](https://takeovermeow.com.tw/sitemap-guide.xml) · [設備搬運準備](https://takeovermeow.com.tw/guide/articles/used-equipment-moving-prep-checklist/) · [濾水設備交接](https://takeovermeow.com.tw/guide/articles/water-filter-handover-for-restaurants/) |
 | 食安喵 | 資料同步 | 首頁標示的公開資料最後同步日期更新為 12 月 31 日，方便讀者核對食品、業者及食安事件資料的時效。 | [食安喵首頁](https://foodsafemeow.com.tw/) |
+| XMY（xmy.tw） | 跨站主題策展 | 網站地圖標示預售屋跨站主題頁於 12 月 31 日更新，頁面現收錄來自 4 站的 62 篇文章。讀者可由同一入口查預售屋合約、各地市場與交屋。 | [預售屋跨站主題](https://xmy.tw/meow/tags/presale-homes) · [XMY 網站地圖](https://xmy.tw/sitemap.xml) |
+| 日股喵 | 產業與財報研究 | 公開 3 篇研究，整理日本防衛產業策略與 IHI 財報、三井物產的人才指標，以及東麗與台灣業者的材料合資案。讀者可循來源核對公司揭露與產業脈絡。 | [防衛產業與 IHI](https://jpstockmeow.com.tw/articles/japan-defense-industrial-base-strategy-ihi-revenue-check/) · [三井物產](https://jpstockmeow.com.tw/articles/mitsui-1-trillion-profit-human-capital-strategy/) · [東麗合資案](https://jpstockmeow.com.tw/articles/toray-aemc-taiwan-polyimide-joint-venture/) |
+| ESG喵 | 產業指南 | 公開再生料與關鍵礦物盤點指南，製造業讀者可依材料與來源整理四類清單。 | [再生料與關鍵礦物](https://esgmeow.com.tw/learn/recycled-material-critical-mineral-inventory/) |
+| 台灣交通喵 | 機場交通指南修訂 | 更新桃園機場捷運首末班車指南。旅客可依平假日查直達車與普通車，並核對跨日班次。 | [桃園機捷首末班](https://twtransitmeow.com.tw/articles/airport-mrt-first-last-train-express-local-timetable/) |
+| 回收喵 | 報廢補助指南 | 公開臺北老舊機車報廢補助指南，已完成報廢的車主可查申請期限、應備資料和可選補助。 | [老舊機車報廢補助](https://recyclemeow.com.tw/articles/taipei-old-motorcycle-scrap-subsidy-2026/) |
+| 關係喵 | 家庭溝通指南 | 公開與久未聯絡家人重新開口的指南，整理聯絡前可先想清楚的界線與期待。 | [家庭聯絡指南](https://relationmeow.com.tw/articles/reconnect-with-family-after-years-of-silence/) |
+| 法國喵 | 旅行指南修訂 | 更新法國自由行的天數、城市順序與預算指南，方便首次出發的讀者核對入境及巴黎交通和票券資訊。 | [法國自由行指南](https://francemeow.com.tw/articles/topic/france-travel-itinerary/) |
+| 補助申辦喵 | 租金補貼指南修訂 | 更新租金補貼簽約前的房屋查核指南。讀者可先查稅籍、登記及住宅用途，再確認申請所需資料。 | [租金補貼房屋查核](https://govmeow.com.tw/articles/rent-subsidy-legal-housing-check/) |
 
 ## 2026-12-30
 
